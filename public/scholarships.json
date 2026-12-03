@@ -76,6 +76,86 @@
     "needs_review": true
   },
   {
+    "id": "a17107-010",
+    "title": "社團法人中華民國隧道協會-福清青年獎學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a17107-010",
+    "category": "民間",
+    "deadline": "2027-01-05",
+    "amount": "每名30,000元",
+    "quota": "全國10名",
+    "apply_docs": "1.最近脫帽半身2吋照片一 張(貼妥於推薦書上)。 2.隧道工程、地下空間工程、工程地質 、土木施工學等與隧道相關課程學分證明及課綱資料。 3.推薦書1式乙份( 推薦書格式如附件)。 4.自薦資料乙份，內容應包含（限2頁A4或三分鐘影片）： (1)隧道相關經驗(2)對隧道工程之期許及展望(3)為何我應得到此獎學金",
+    "submit_methods": [
+      "線上"
+    ],
+    "form_url": "https://sgd.adm.ncku.edu.tw/sch_file/a17表格/a17107-010申請表格.7z",
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四",
+        "碩",
+        "博"
+      ],
+      "colleges": null,
+      "departments": null,
+      "identity": "all",
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 60,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": "1.土木、水利、地質、營建、資源工程等工程相關學系三年級以上獲研究所學生。 2.曾修習 隧道工程、地下空間工程、工程地 質、土木施工學等與隧道相關課程並取得學分者。",
+      "can_combine": true
+    },
+    "raw_text": "系所條件：工學院,規劃與設學院,理學院\n身份條件(家庭狀況)：不限\n其他條件：1.土木、水利、地質、營建、資源工程等工程相關學系三年級以上獲研究所學生。 2.曾修習 隧道工程、地下空間工程、工程地 質、土木施工學等與隧道相關課程並取得學分者。\n應繳文件：1.最近脫帽半身2吋照片一 張(貼妥於推薦書上)。 2.隧道工程、地下空間工程、工程地質 、土木施工學等與隧道相關課程學分證明及課綱資料。 3.推薦書1式乙份( 推薦書格式如附件)。 4.自薦資料乙份，內容應包含（限2頁A4或三分鐘影片）： (1)隧道相關經驗(2)對隧道工程之期許及展望(3)為何我應得到此獎學金\n注意事項：相關申請資訊 請至 https://forms.gle/3PxqFBvTaGrk9n4y9 參閱及線上雲端申請。",
+    "needs_review": true
+  },
+  {
+    "id": "a13113-050",
+    "title": "國立成功大學VP foundation許定烽余惠順獎學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a13113-050",
+    "category": "校內",
+    "deadline": "2026-12-30",
+    "amount": "美金2000【以當年度捐贈金額扣除相關手續費用，轉換為新臺幣（依當時匯率）之數額為準】",
+    "quota": "1名",
+    "apply_docs": "1.申請書。 2.成績單。 3.班排名證明書(無班排名者免附)。 4.在學證明。 5.學生本人郵局存摺正面影本 。 【請備妥以上文件，上傳至 google 表單(網址：https://forms.gle/gmqysohy1aySXYLv9) ，勿繳交紙本。】",
+    "submit_methods": [
+      "郵寄"
+    ],
+    "form_url": "https://sgd.adm.ncku.edu.tw/sch_file/a13表格/a13113-050申請表格.7z",
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四",
+        "碩",
+        "博"
+      ],
+      "colleges": null,
+      "departments": null,
+      "identity": null,
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 0,
+      "conduct_note": "操行成績需達 85 分",
+      "other_requirements": "114學年在就讀系所班排名平均達前 30 %",
+      "can_combine": true
+    },
+    "raw_text": "系所條件：生物科學與科技學院、醫學院\n身份條件(家庭狀況)：不限\n身份限制：不含新生、休學生、延畢生及前一學期就讀他校者\n其他條件：114學年在就讀系所班排名平均達前 30 %\n區域條件：不限\n應繳文件：1.申請書。 2.成績單。 3.班排名證明書(無班排名者免附)。 4.在學證明。 5.學生本人郵局存摺正面影本 。 【請備妥以上文件，上傳至 google 表單(網址：https://forms.gle/gmqysohy1aySXYLv9) ，勿繳交紙本。】\n注意事項：1. 審查方式：依前一學年班排名平均高低，擇優核給 2.申請(含上網填報)期限：115年11月30日至115年12月30日 中午12:00止)",
+    "needs_review": true
+  },
+  {
     "id": "a3491-407",
     "title": "財團法人嘉義西區扶輪社文教基金會-獎學金",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a3491-407",
@@ -2216,46 +2296,6 @@
     "needs_review": false
   },
   {
-    "id": "a1188-140",
-    "title": "財團法人宋映潭先生文教基金會-宋映潭先生獎學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a1188-140",
-    "category": "民間",
-    "deadline": "2026-10-15",
-    "amount": "每名30,000元",
-    "quota": "全國10名",
-    "apply_docs": "欲申請本項獎助學金者，請至網址 https://drive.google.com/drive/folders/1WMN5EpqQYwO30se-8Nvp0_-yv-SH5zEi?usp=sharing 參閱相關申請辦法及下載申請表格(請蓋妥各系所核章)，並於申請期限前，備妥相關資料， 逕寄至104台北市中山區松江路54號3樓 財團法人宋映潭先生文教基金會 收",
-    "submit_methods": [
-      "郵寄"
-    ],
-    "form_url": null,
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四",
-        "碩",
-        "博"
-      ],
-      "colleges": "all",
-      "departments": "all",
-      "identity": null,
-      "economic_status": [
-        "無限制"
-      ],
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 80,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": "不含在職進修生\n1.大二以上,研一生 2.未享公費及未領其他獎學金",
-      "can_combine": false
-    },
-    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n身份限制：不含在職進修生\n其他條件：1.大二以上,研一生 2.未享公費及未領其他獎學金\n區域條件：具有中華民國國籍\n應繳文件：欲申請本項獎助學金者，請至網址 https://drive.google.com/drive/folders/1WMN5EpqQYwO30se-8Nvp0_-yv-SH5zEi?usp=sharing 參閱相關申請辦法及下載申請表格(請蓋妥各系所核章)，並於申請期限前，備妥相關資料， 逕寄至104台北市中山區松江路54號3樓 財團法人宋映潭先生文教基金會 收",
-    "needs_review": true
-  },
-  {
     "id": "a4188-060",
     "title": "財團法人鄭豐喜文化教育基金會-鄭豐喜獎學金",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a4188-060",
@@ -2296,6 +2336,46 @@
     },
     "raw_text": "系所條件：不限\n身份條件(家庭狀況)：特殊教育學生\n其他條件：未領其他獎學金\n應繳文件：1.申請書1份(簽名並蓋章)請至 http://www.cfh.org.tw 下載相關申請表格及查閱相關辦法 2.全身生活照片不同二張(彩色) 3.成績單1份(新生用入學成績) 4.推薦書1份(推薦保人應一同填具並簽名蓋章) 5.在學證明(請至註冊組辦理)、身分證、身心障礙證明影本 6.自傳1份 7.生涯規劃報告(敘述對未來的規劃、學習計畫、回饋社會計畫) 8.社福論文：請參看網站引言說明\n注意事項：1.申請手續填寫不實,缺件等不予錄取 2.評等比例發放甲等：40,000 ,乙等30,000 ,丙等20,000 ,丁等10,000 3.自傳,生涯規劃,社福論文都要1500字以上 4.詳細資料請至 http://www.cfh.org.tw 查詢或下載相關申請表格 5.備妥資料後，請於申請期限前逕寄至台北市南京東路五段230號14樓之3 財團法人鄭豐喜文化教育基金會收",
     "needs_review": false
+  },
+  {
+    "id": "a1188-140",
+    "title": "財團法人宋映潭先生文教基金會-宋映潭先生獎學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a1188-140",
+    "category": "民間",
+    "deadline": "2026-10-15",
+    "amount": "每名30,000元",
+    "quota": "全國10名",
+    "apply_docs": "欲申請本項獎助學金者，請至網址 https://drive.google.com/drive/folders/1WMN5EpqQYwO30se-8Nvp0_-yv-SH5zEi?usp=sharing 參閱相關申請辦法及下載申請表格(請蓋妥各系所核章)，並於申請期限前，備妥相關資料， 逕寄至104台北市中山區松江路54號3樓 財團法人宋映潭先生文教基金會 收",
+    "submit_methods": [
+      "郵寄"
+    ],
+    "form_url": null,
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四",
+        "碩",
+        "博"
+      ],
+      "colleges": "all",
+      "departments": "all",
+      "identity": null,
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 80,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": "不含在職進修生\n1.大二以上,研一生 2.未享公費及未領其他獎學金",
+      "can_combine": false
+    },
+    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n身份限制：不含在職進修生\n其他條件：1.大二以上,研一生 2.未享公費及未領其他獎學金\n區域條件：具有中華民國國籍\n應繳文件：欲申請本項獎助學金者，請至網址 https://drive.google.com/drive/folders/1WMN5EpqQYwO30se-8Nvp0_-yv-SH5zEi?usp=sharing 參閱相關申請辦法及下載申請表格(請蓋妥各系所核章)，並於申請期限前，備妥相關資料， 逕寄至104台北市中山區松江路54號3樓 財團法人宋映潭先生文教基金會 收",
+    "needs_review": true
   },
   {
     "id": "a15106-100",
@@ -2968,47 +3048,6 @@
     "needs_review": false
   },
   {
-    "id": "a13113-040",
-    "title": "國立成功大學富秋清寒獎學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a13113-040",
-    "category": "校內",
-    "deadline": "2026-10-07",
-    "amount": "每名30,000元整(但視當年度孳息扣除相關手續費用及實際換匯之新臺幣額度，得酌予調整本獎學金之發放金額)",
-    "quota": "上學期共3名(大二至大四各1名為原則)；下學期共5名(大一2名及大二至大四各1名為原則)",
-    "apply_docs": "1.申請書。 2. 成績單。 3.班排名證明。 4.在學證明。 5.低收入戶、中低收入戶、特殊境遇家庭證明之證明文件。 6.郵局存摺正面影本。 【請備妥以上文件，上傳至google 表單(網址：https://forms.gle/QXfHtStYtEDxFhkY9)，請勿繳交紙本。】",
-    "submit_methods": [
-      "郵寄"
-    ],
-    "form_url": "https://sgd.adm.ncku.edu.tw/sch_file/a13表格/a13113-040申請表格.7z",
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四"
-      ],
-      "colleges": "all",
-      "departments": "all",
-      "identity": null,
-      "economic_status": [
-        "低收",
-        "中低收"
-      ],
-      "special_conditions": [
-        "特殊境遇家庭"
-      ],
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 0,
-      "conduct_note": "操行成績需達 85 分",
-      "other_requirements": "1. 前一學期班排名達前30 %。 2.獲獎學生需親筆撰寫感謝信一封。",
-      "can_combine": false
-    },
-    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：大專校院不利處境學生助學計畫、低收入戶、中低收入戶、特殊境遇家庭\n身份限制：不含研究所、休學生延畢生及前一學期就讀他校者\n其他條件：1. 前一學期班排名達前30 %。 2.獲獎學生需親筆撰寫感謝信一封。\n應繳文件：1.申請書。 2. 成績單。 3.班排名證明。 4.在學證明。 5.低收入戶、中低收入戶、特殊境遇家庭證明之證明文件。 6.郵局存摺正面影本。 【請備妥以上文件，上傳至google 表單(網址：https://forms.gle/QXfHtStYtEDxFhkY9)，請勿繳交紙本。】\n注意事項：1.申請(含上網填報)期限：115年09月03日至115年10月07日 中午12:00止。 2.審查方式：依前一學期班排名高低，依序核給符合大專校院不利處境學生助學計畫(依該計畫家庭年所得之級距由低至高優先給予)、特殊境遇家庭、中低收入戶及低收入戶之學生。",
-    "needs_review": true
-  },
-  {
     "id": "a13113-060",
     "title": "國立成功大學張盞女士紀念獎學金",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a13113-060",
@@ -3047,6 +3086,47 @@
       "can_combine": true
     },
     "raw_text": "系所條件：不限\n身份條件(家庭狀況)：中低收入戶、特殊境遇家庭、低收入戶或獲領前一學年度大專校院不利處境學生助學計畫之助學金者\n身份限制：不含大一生、休學生、延畢生、前一學期就讀他校者\n其他條件：前一學期在就讀系所班排名前30%\n區域條件：不限\n應繳文件：1.申請書。 2.自傳及家境說明書(格式不拘)。 3.成績單。 4.班排名證明書 。 5. 在學證明 或 蓋有註冊章之學生證影本。 6.其他證明文件(如中低收入戶或特殊境遇家庭或低收入戶證明)。 7.學生本人郵局存摺正面影本 。 【請備妥以上文件，上傳至google 表單(網址：https://forms.gle/jQAb6iKbGuqsXiYn7) ，勿繳交紙本。】\n注意事項：1.審查方式：依前一學期班排名高低，依序核給符合中低收入戶、特殊境遇家庭、低收入戶或獲領前一學年度大專校院不利處境學生助學計畫之助學金者(依計畫家庭年所得級距由低至高優先給予)。 2.申請(含上網填報)期限：115年07月27日至115年10月07日 中午12:00止。",
+    "needs_review": true
+  },
+  {
+    "id": "a13113-040",
+    "title": "國立成功大學富秋清寒獎學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a13113-040",
+    "category": "校內",
+    "deadline": "2026-10-07",
+    "amount": "每名30,000元整(但視當年度孳息扣除相關手續費用及實際換匯之新臺幣額度，得酌予調整本獎學金之發放金額)",
+    "quota": "上學期共3名(大二至大四各1名為原則)；下學期共5名(大一2名及大二至大四各1名為原則)",
+    "apply_docs": "1.申請書。 2. 成績單。 3.班排名證明。 4.在學證明。 5.低收入戶、中低收入戶、特殊境遇家庭證明之證明文件。 6.郵局存摺正面影本。 【請備妥以上文件，上傳至google 表單(網址：https://forms.gle/QXfHtStYtEDxFhkY9)，請勿繳交紙本。】",
+    "submit_methods": [
+      "郵寄"
+    ],
+    "form_url": "https://sgd.adm.ncku.edu.tw/sch_file/a13表格/a13113-040申請表格.7z",
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四"
+      ],
+      "colleges": "all",
+      "departments": "all",
+      "identity": null,
+      "economic_status": [
+        "低收",
+        "中低收"
+      ],
+      "special_conditions": [
+        "特殊境遇家庭"
+      ],
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 0,
+      "conduct_note": "操行成績需達 85 分",
+      "other_requirements": "1. 前一學期班排名達前30 %。 2.獲獎學生需親筆撰寫感謝信一封。",
+      "can_combine": false
+    },
+    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：大專校院不利處境學生助學計畫、低收入戶、中低收入戶、特殊境遇家庭\n身份限制：不含研究所、休學生延畢生及前一學期就讀他校者\n其他條件：1. 前一學期班排名達前30 %。 2.獲獎學生需親筆撰寫感謝信一封。\n應繳文件：1.申請書。 2. 成績單。 3.班排名證明。 4.在學證明。 5.低收入戶、中低收入戶、特殊境遇家庭證明之證明文件。 6.郵局存摺正面影本。 【請備妥以上文件，上傳至google 表單(網址：https://forms.gle/QXfHtStYtEDxFhkY9)，請勿繳交紙本。】\n注意事項：1.申請(含上網填報)期限：115年09月03日至115年10月07日 中午12:00止。 2.審查方式：依前一學期班排名高低，依序核給符合大專校院不利處境學生助學計畫(依該計畫家庭年所得之級距由低至高優先給予)、特殊境遇家庭、中低收入戶及低收入戶之學生。",
     "needs_review": true
   },
   {
@@ -3248,86 +3328,6 @@
     "needs_review": true
   },
   {
-    "id": "e0188-020",
-    "title": "國立成功大學-台達電子優秀學生獎學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=e0188-020",
-    "category": "校內",
-    "deadline": "2026-10-07",
-    "amount": "每名15,000元",
-    "quota": "電機系2名，機械系1名，材料系1名",
-    "apply_docs": "1.本校申請書。 2.在學證明 或 蓋有註冊章之學生證影本。 3.成績單。 4.政府單位出具低收入戶、中低收入戶、特殊境遇家庭正本證明書(無，則免繳交)。 5.學生本人郵局存摺正面影本 。 【請備妥以上文件，上傳至google表單(網址：https://forms.gle/SWjPgFNWUaLmCUfD9)，請勿繳交紙本。】",
-    "submit_methods": [
-      "郵寄"
-    ],
-    "form_url": "https://sgd.adm.ncku.edu.tw/sch_file/e01表格/e0188-020申請表格.7z",
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四",
-        "碩",
-        "博"
-      ],
-      "colleges": null,
-      "departments": null,
-      "identity": null,
-      "economic_status": [
-        "無限制"
-      ],
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 65,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": "受獎學生人選，以清寒生優先",
-      "can_combine": true
-    },
-    "raw_text": "系所條件：電機系,電機所,機械系,機械所,材料系,材料所\n身份條件(家庭狀況)：不限\n身份限制：不含新生、休學生、延畢生\n其他條件：受獎學生人選，以清寒生優先\n應繳文件：1.本校申請書。 2.在學證明 或 蓋有註冊章之學生證影本。 3.成績單。 4.政府單位出具低收入戶、中低收入戶、特殊境遇家庭正本證明書(無，則免繳交)。 5.學生本人郵局存摺正面影本 。 【請備妥以上文件，上傳至google表單(網址：https://forms.gle/SWjPgFNWUaLmCUfD9)，請勿繳交紙本。】\n注意事項：1.優秀學生：前一學年在本校學業平均成績需達85分以上。 2.申請(含上網填報)期限：115年08月14日至115年10月07日 中午12:00止。",
-    "needs_review": true
-  },
-  {
-    "id": "c0088-040",
-    "title": "國立成功大學-吳威儀先生獎學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=c0088-040",
-    "category": "校內",
-    "deadline": "2026-10-07",
-    "amount": "每名5,000元",
-    "quota": "建築學系4名、理學院1名、工學院2名",
-    "apply_docs": "1.本校申請書。 2.成績單。 3.在學證明 或 蓋有註冊章之學生證影本。 4.低收入戶、中低收入戶或特殊境遇家庭證明。 5.學生本人郵局存摺正面影本。 【請備妥以上文件，上傳至google 表單(網址：https://forms.gle/u3CsRYc4tqeGYgS8A) ，請勿繳交紙本。】",
-    "submit_methods": [
-      "郵寄"
-    ],
-    "form_url": "https://sgd.adm.ncku.edu.tw/sch_file/c00表格/c0088-040申請表格.7z",
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四",
-        "碩",
-        "博"
-      ],
-      "colleges": null,
-      "departments": null,
-      "identity": null,
-      "economic_status": [
-        "清寒"
-      ],
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 70,
-      "conduct_note": "操行成績需達 85 分",
-      "other_requirements": null,
-      "can_combine": false
-    },
-    "raw_text": "系所條件：建築系,理學院,工學院\n身份條件(家庭狀況)：清寒生\n身份限制：不含一年級生\n應繳文件：1.本校申請書。 2.成績單。 3.在學證明 或 蓋有註冊章之學生證影本。 4.低收入戶、中低收入戶或特殊境遇家庭證明。 5.學生本人郵局存摺正面影本。 【請備妥以上文件，上傳至google 表單(網址：https://forms.gle/u3CsRYc4tqeGYgS8A) ，請勿繳交紙本。】\n注意事項：申請(含上網填報)期限：115年08月13日至115年10月07日 中午12:00止。",
-    "needs_review": true
-  },
-  {
     "id": "e1088-020",
     "title": "國立成功大學-蔡玹紀念獎學金",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=e1088-020",
@@ -3439,6 +3439,86 @@
       "can_combine": false
     },
     "raw_text": "系所條件：交管系\n身份條件(家庭狀況)：清寒生\n身份限制：不含新生、大二生\n其他條件：1.非低收入戶而屬清寒者：前學期學業平均成績80分以上；操行成績80分以上。 2.未受記過以上之處分。\n應繳文件：1.本校申請書。 2.在學證明 或 蓋有註冊章之學生證影本。 3.成績單。 4.獎懲證明(直接拿成績單，至生輔組蓋\"無懲處紀錄章\"即可)。 5.低收入戶證明 或 鄉鎮區公所出具之清寒證明 (如中低收入戶證明書、特殊境遇家庭證明書) 。 6.免繳綜所稅證明或近年繳交綜所稅之存據影本(無，則免附)。 7.戶籍謄本或戶口名簿影本。 8.學生本人郵局存摺正面影本。 【請備妥以上文件，上傳至google 表單(網址：https://forms.gle/HDMfJ5k5Ty7zLnCH6) ，勿繳交紙本。】\n注意事項：1.具低收入戶證明者，優先獲獎。 2.申請(含上網填報)期限：115年08月18日至115年10月07日 中午12:00止。",
+    "needs_review": true
+  },
+  {
+    "id": "e0188-020",
+    "title": "國立成功大學-台達電子優秀學生獎學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=e0188-020",
+    "category": "校內",
+    "deadline": "2026-10-07",
+    "amount": "每名15,000元",
+    "quota": "電機系2名，機械系1名，材料系1名",
+    "apply_docs": "1.本校申請書。 2.在學證明 或 蓋有註冊章之學生證影本。 3.成績單。 4.政府單位出具低收入戶、中低收入戶、特殊境遇家庭正本證明書(無，則免繳交)。 5.學生本人郵局存摺正面影本 。 【請備妥以上文件，上傳至google表單(網址：https://forms.gle/SWjPgFNWUaLmCUfD9)，請勿繳交紙本。】",
+    "submit_methods": [
+      "郵寄"
+    ],
+    "form_url": "https://sgd.adm.ncku.edu.tw/sch_file/e01表格/e0188-020申請表格.7z",
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四",
+        "碩",
+        "博"
+      ],
+      "colleges": null,
+      "departments": null,
+      "identity": null,
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 65,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": "受獎學生人選，以清寒生優先",
+      "can_combine": true
+    },
+    "raw_text": "系所條件：電機系,電機所,機械系,機械所,材料系,材料所\n身份條件(家庭狀況)：不限\n身份限制：不含新生、休學生、延畢生\n其他條件：受獎學生人選，以清寒生優先\n應繳文件：1.本校申請書。 2.在學證明 或 蓋有註冊章之學生證影本。 3.成績單。 4.政府單位出具低收入戶、中低收入戶、特殊境遇家庭正本證明書(無，則免繳交)。 5.學生本人郵局存摺正面影本 。 【請備妥以上文件，上傳至google表單(網址：https://forms.gle/SWjPgFNWUaLmCUfD9)，請勿繳交紙本。】\n注意事項：1.優秀學生：前一學年在本校學業平均成績需達85分以上。 2.申請(含上網填報)期限：115年08月14日至115年10月07日 中午12:00止。",
+    "needs_review": true
+  },
+  {
+    "id": "c0088-040",
+    "title": "國立成功大學-吳威儀先生獎學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=c0088-040",
+    "category": "校內",
+    "deadline": "2026-10-07",
+    "amount": "每名5,000元",
+    "quota": "建築學系4名、理學院1名、工學院2名",
+    "apply_docs": "1.本校申請書。 2.成績單。 3.在學證明 或 蓋有註冊章之學生證影本。 4.低收入戶、中低收入戶或特殊境遇家庭證明。 5.學生本人郵局存摺正面影本。 【請備妥以上文件，上傳至google 表單(網址：https://forms.gle/u3CsRYc4tqeGYgS8A) ，請勿繳交紙本。】",
+    "submit_methods": [
+      "郵寄"
+    ],
+    "form_url": "https://sgd.adm.ncku.edu.tw/sch_file/c00表格/c0088-040申請表格.7z",
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四",
+        "碩",
+        "博"
+      ],
+      "colleges": null,
+      "departments": null,
+      "identity": null,
+      "economic_status": [
+        "清寒"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 70,
+      "conduct_note": "操行成績需達 85 分",
+      "other_requirements": null,
+      "can_combine": false
+    },
+    "raw_text": "系所條件：建築系,理學院,工學院\n身份條件(家庭狀況)：清寒生\n身份限制：不含一年級生\n應繳文件：1.本校申請書。 2.成績單。 3.在學證明 或 蓋有註冊章之學生證影本。 4.低收入戶、中低收入戶或特殊境遇家庭證明。 5.學生本人郵局存摺正面影本。 【請備妥以上文件，上傳至google 表單(網址：https://forms.gle/u3CsRYc4tqeGYgS8A) ，請勿繳交紙本。】\n注意事項：申請(含上網填報)期限：115年08月13日至115年10月07日 中午12:00止。",
     "needs_review": true
   },
   {
@@ -4049,6 +4129,46 @@
     "needs_review": true
   },
   {
+    "id": "a4595-010",
+    "title": "財團法人慈光山佛教基金會-慈光山人文獎大專學生獎助學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a4595-010",
+    "category": "民間",
+    "deadline": "2026-09-30",
+    "amount": "大學部每名10,000元、研究生每名12,000元",
+    "quota": "不定，依成績及文章而定",
+    "apply_docs": "1.申請表1份(申請表格請向慈光山人乘寺各分支道場領取或至慈光山資訊網『 http://www.zgs.org.tw 』下載 ，並請親自簽章。 2.在學證明(請至註冊組申請) 3.成績單1份及獎懲紀錄證明一份 4.閱讀心得或指定論文一篇並列印2份(請用word檔打,列印於A4紙張) 5.申請清寒獎學金者，請附戶籍騰本和低收入戶證明各1份",
+    "submit_methods": [
+      "親送"
+    ],
+    "form_url": null,
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四",
+        "碩",
+        "博"
+      ],
+      "colleges": "all",
+      "departments": "all",
+      "identity": null,
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 80,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": "清寒學生需檢具低收入戶證明，學業成績得降低五分。",
+      "can_combine": false
+    },
+    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n身份限制：不含大一新生、在職專班、進修部、空中大學、社區大學生\n其他條件：清寒學生需檢具低收入戶證明，學業成績得降低五分。\n應繳文件：1.申請表1份(申請表格請向慈光山人乘寺各分支道場領取或至慈光山資訊網『 http://www.zgs.org.tw 』下載 ，並請親自簽章。 2.在學證明(請至註冊組申請) 3.成績單1份及獎懲紀錄證明一份 4.閱讀心得或指定論文一篇並列印2份(請用word檔打,列印於A4紙張) 5.申請清寒獎學金者，請附戶籍騰本和低收入戶證明各1份\n注意事項：1. 申請文件請寄「55541南投縣魚池鄉東池村東興巷24-8號 財團法人慈光山佛教基金會」，信封請註明「申請大專獎學金」。 2. 聯絡電話：049-2896352、2896025。。 3. 受獎學生日後須親自領獎。",
+    "needs_review": true
+  },
+  {
     "id": "a3394-010",
     "title": "新北市政府-原住民學生獎助學金",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a3394-010",
@@ -4091,46 +4211,6 @@
     },
     "raw_text": "系所條件：不限\n身份條件(家庭狀況)：具有原住民身分\n身份限制：不含公費生,在職進修\n其他條件：1.研究生成績需達80分以上。 2.低收入戶生成績60分以上。 3.未享有其他獎學金。\n區域條件：設籍新北市六個月以上\n應繳文件：欲申請本項獎助學金者，請至網址 https://www.ntpc.edu.tw/home.jsp?id=3d145d2a095e211d 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，逕寄至新北市樹林高中教務處(23860新北市樹林區中華路8號)\n注意事項：1.上學期有記過以上處分者及一年級新生不得申請 2.就讀各類附設進修學校者不得申請 3.公費留學,在職進修及第三年起之研究所學生不得申請",
     "needs_review": false
-  },
-  {
-    "id": "a4595-010",
-    "title": "財團法人慈光山佛教基金會-慈光山人文獎大專學生獎助學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a4595-010",
-    "category": "民間",
-    "deadline": "2026-09-30",
-    "amount": "大學部每名10,000元、研究生每名12,000元",
-    "quota": "不定，依成績及文章而定",
-    "apply_docs": "1.申請表1份(申請表格請向慈光山人乘寺各分支道場領取或至慈光山資訊網『 http://www.zgs.org.tw 』下載 ，並請親自簽章。 2.在學證明(請至註冊組申請) 3.成績單1份及獎懲紀錄證明一份 4.閱讀心得或指定論文一篇並列印2份(請用word檔打,列印於A4紙張) 5.申請清寒獎學金者，請附戶籍騰本和低收入戶證明各1份",
-    "submit_methods": [
-      "親送"
-    ],
-    "form_url": null,
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四",
-        "碩",
-        "博"
-      ],
-      "colleges": "all",
-      "departments": "all",
-      "identity": null,
-      "economic_status": [
-        "無限制"
-      ],
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 80,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": "清寒學生需檢具低收入戶證明，學業成績得降低五分。",
-      "can_combine": false
-    },
-    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n身份限制：不含大一新生、在職專班、進修部、空中大學、社區大學生\n其他條件：清寒學生需檢具低收入戶證明，學業成績得降低五分。\n應繳文件：1.申請表1份(申請表格請向慈光山人乘寺各分支道場領取或至慈光山資訊網『 http://www.zgs.org.tw 』下載 ，並請親自簽章。 2.在學證明(請至註冊組申請) 3.成績單1份及獎懲紀錄證明一份 4.閱讀心得或指定論文一篇並列印2份(請用word檔打,列印於A4紙張) 5.申請清寒獎學金者，請附戶籍騰本和低收入戶證明各1份\n注意事項：1. 申請文件請寄「55541南投縣魚池鄉東池村東興巷24-8號 財團法人慈光山佛教基金會」，信封請註明「申請大專獎學金」。 2. 聯絡電話：049-2896352、2896025。。 3. 受獎學生日後須親自領獎。",
-    "needs_review": true
   },
   {
     "id": "a3198-103",
@@ -4210,48 +4290,6 @@
       "can_combine": false
     },
     "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n其他條件：詳細辦法請至網址http:www.ndidf.org.tw/法規資料項下，下載及查閱。\n區域條件：具有中華民國國籍\n應繳文件：1申請表1份(請至網址https://www.ndidf.org.tw/news/ 最新消息下載) 2.中文500字以內論文內容摘要。 3.近五年內發表之學術著作(影印摘要及發表期刊處證明)。 4.碩士論文(影印封面、目錄、中英文摘要、論文審定書口試教授簽署頁、結論與建議等章節即可，碩士班直升博士班之申請人提供證明文件免繳碩士論文) 5.通過博士學位論文提審考試證明文件、績優學術事蹟等資料。 注意事項： 申請案須依本會規定表格，檢附申請書、博士論文研究計畫、指導教授初評意見、近五年內發表之學術著作，及碩士論文等資料（碩士班直升博士班之申請人免繳碩士論文）\n注意事項：1.請於申請期限前，備妥文件逕寄至:104-99台北中山郵政90010號信箱「國防工業發展基金會」， 信封上請註明「申請國防工業獎學金」。 2.請附電子檔寄至service.ndidf@msa.hinet.net，主旨請註明「申請國防工業獎學金」 3.若有疑問請洽:(02)8509-9353葉先生詢問，或上http:www.ndidf.org.tw/法規資料，下載申請表。",
-    "needs_review": false
-  },
-  {
-    "id": "a3397-010",
-    "title": "桃園市政府-原住民學生獎助清寒獎助金及優秀獎學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a3397-010",
-    "category": "政府",
-    "deadline": "2026-09-30",
-    "amount": "學士班每名10,000元，碩士班每名15,000元，博士班每名20,000元",
-    "quota": "不定",
-    "apply_docs": "欲申請本項獎助學金者，請至網址 https://ipb.tycg.gov.tw/News_Content.aspx?n=11010&s=1077352 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，繳交至生輔組辦理。",
-    "submit_methods": [
-      "親送"
-    ],
-    "form_url": null,
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四"
-      ],
-      "colleges": "all",
-      "departments": "all",
-      "identity": [
-        "原住民"
-      ],
-      "economic_status": [
-        "無限制"
-      ],
-      "special_conditions": null,
-      "region": [
-        "桃園市"
-      ],
-      "region_extra": true,
-      "region_raw": "設籍桃園市四個月以上",
-      "gpa_min": 70,
-      "conduct_note": null,
-      "other_requirements": "1.未領其他獎學金 2.各級學校一年級第一學期新生不得申請 3.研究所碩三(含)以上 不得申請",
-      "can_combine": false
-    },
-    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：具有原住民身分\n身份限制：不含公費生,在職進修,進修推廣,新生\n其他條件：1.未領其他獎學金 2.各級學校一年級第一學期新生不得申請 3.研究所碩三(含)以上 不得申請\n區域條件：設籍桃園市四個月以上\n應繳文件：欲申請本項獎助學金者，請至網址 https://ipb.tycg.gov.tw/News_Content.aspx?n=11010&s=1077352 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，繳交至生輔組辦理。\n注意事項：1.申請優秀學生獎助學金不須附家庭狀況訪視表(學業成績須達80分以上) 2.申請清寒學生獎助學金除低收入戶/中低收入戶外皆須附家庭狀況調查表",
     "needs_review": false
   },
   {
@@ -4335,6 +4373,48 @@
       "can_combine": true
     },
     "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n其他條件：不限\n應繳文件：1.欲申請本項獎學金，請於申請期限前，依申請辦法第五條規定，先完成步驟三將WORD檔以及繳交資料(需先掃描PDF檔)，先寄送本校承辦人信箱z9411005@email.ncku.edu.tw ，紙本也同步繳交至生輔組。本校將推薦最優1位甄選，推薦不代表獲獎。 2.相關資訊請至https://www.buddha-charity.org下載申請表及查閱申請辦法",
+    "needs_review": false
+  },
+  {
+    "id": "a3397-010",
+    "title": "桃園市政府-原住民學生獎助清寒獎助金及優秀獎學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a3397-010",
+    "category": "政府",
+    "deadline": "2026-09-30",
+    "amount": "學士班每名10,000元，碩士班每名15,000元，博士班每名20,000元",
+    "quota": "不定",
+    "apply_docs": "欲申請本項獎助學金者，請至網址 https://ipb.tycg.gov.tw/News_Content.aspx?n=11010&s=1077352 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，繳交至生輔組辦理。",
+    "submit_methods": [
+      "親送"
+    ],
+    "form_url": null,
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四"
+      ],
+      "colleges": "all",
+      "departments": "all",
+      "identity": [
+        "原住民"
+      ],
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": null,
+      "region": [
+        "桃園市"
+      ],
+      "region_extra": true,
+      "region_raw": "設籍桃園市四個月以上",
+      "gpa_min": 70,
+      "conduct_note": null,
+      "other_requirements": "1.未領其他獎學金 2.各級學校一年級第一學期新生不得申請 3.研究所碩三(含)以上 不得申請",
+      "can_combine": false
+    },
+    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：具有原住民身分\n身份限制：不含公費生,在職進修,進修推廣,新生\n其他條件：1.未領其他獎學金 2.各級學校一年級第一學期新生不得申請 3.研究所碩三(含)以上 不得申請\n區域條件：設籍桃園市四個月以上\n應繳文件：欲申請本項獎助學金者，請至網址 https://ipb.tycg.gov.tw/News_Content.aspx?n=11010&s=1077352 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，繳交至生輔組辦理。\n注意事項：1.申請優秀學生獎助學金不須附家庭狀況訪視表(學業成績須達80分以上) 2.申請清寒學生獎助學金除低收入戶/中低收入戶外皆須附家庭狀況調查表",
     "needs_review": false
   },
   {
@@ -4763,82 +4843,6 @@
     "needs_review": false
   },
   {
-    "id": "a16113-040",
-    "title": "旺矽科技股份有限公司-人才培育獎助學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a16113-040",
-    "category": "民間",
-    "deadline": "2026-09-30",
-    "amount": "碩士生每名每期100,000元、碩士生(產學班)每名每期150,000元、博士生每名每期200,000元",
-    "quota": "至多10名",
-    "apply_docs": "欲申請本項獎助學金者，請至網址 https://drive.google.com/drive/folders/18uUzI7f5HhVEui6JnfJYVY_zQkXO5bOz?usp=sharing 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，逕寄至 地址：302新竹縣竹北市中和街155號 旺矽科技股份有限公司 人力資源部(註明人才培育獎學金申請) 。",
-    "submit_methods": [
-      "郵寄"
-    ],
-    "form_url": null,
-    "eligibility": {
-      "year": [
-        "碩",
-        "博"
-      ],
-      "colleges": null,
-      "departments": null,
-      "identity": "all",
-      "economic_status": [
-        "無限制"
-      ],
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 80,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": null,
-      "can_combine": true
-    },
-    "raw_text": "系所條件：理學院,工學院\n身份條件(家庭狀況)：不限\n應繳文件：欲申請本項獎助學金者，請至網址 https://drive.google.com/drive/folders/18uUzI7f5HhVEui6JnfJYVY_zQkXO5bOz?usp=sharing 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，逕寄至 地址：302新竹縣竹北市中和街155號 旺矽科技股份有限公司 人力資源部(註明人才培育獎學金申請) 。\n注意事項：本獎項具有權利義務性質，請審慎思考再予以申請。",
-    "needs_review": true
-  },
-  {
-    "id": "a17113-030",
-    "title": "台灣護理學會-會員獎學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a17113-030",
-    "category": "民間",
-    "deadline": "2026-09-30",
-    "amount": "不定",
-    "quota": "不定",
-    "apply_docs": "欲申請本項獎助學金者， 請至網址 https://www.act.e-twna.org.tw/ScholarshipWeb/Note/Note_List.aspx 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，進行線上申請。",
-    "submit_methods": [
-      "線上"
-    ],
-    "form_url": null,
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四",
-        "碩",
-        "博"
-      ],
-      "colleges": "all",
-      "departments": "all",
-      "identity": "all",
-      "economic_status": [
-        "無限制"
-      ],
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 80,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": null,
-      "can_combine": true
-    },
-    "raw_text": "系所條件：不限\n應繳文件：欲申請本項獎助學金者， 請至網址 https://www.act.e-twna.org.tw/ScholarshipWeb/Note/Note_List.aspx 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，進行線上申請。",
-    "needs_review": false
-  },
-  {
     "id": "a13113-030",
     "title": "億豐粘銘獎助學金",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a13113-030",
@@ -4955,6 +4959,82 @@
       "can_combine": true
     },
     "raw_text": "系所條件：不限\n應繳文件：1.欲申請本項獎助學金者，請至網址 https://www.starenergy.com.tw/news/index?id=0c6d575a8d9f40df92aef1393b6cc7fc 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，逕寄至 114 台北市內湖區瑞光路480號12樓 星能(股)公司行政管理部(人資)收 2.本獎項具有權利義務性質，請審慎思考再予以申請。\n注意事項：本獎項具有權利義務性質，請審慎思考再予以申請。",
+    "needs_review": false
+  },
+  {
+    "id": "a16113-040",
+    "title": "旺矽科技股份有限公司-人才培育獎助學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a16113-040",
+    "category": "民間",
+    "deadline": "2026-09-30",
+    "amount": "碩士生每名每期100,000元、碩士生(產學班)每名每期150,000元、博士生每名每期200,000元",
+    "quota": "至多10名",
+    "apply_docs": "欲申請本項獎助學金者，請至網址 https://drive.google.com/drive/folders/18uUzI7f5HhVEui6JnfJYVY_zQkXO5bOz?usp=sharing 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，逕寄至 地址：302新竹縣竹北市中和街155號 旺矽科技股份有限公司 人力資源部(註明人才培育獎學金申請) 。",
+    "submit_methods": [
+      "郵寄"
+    ],
+    "form_url": null,
+    "eligibility": {
+      "year": [
+        "碩",
+        "博"
+      ],
+      "colleges": null,
+      "departments": null,
+      "identity": "all",
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 80,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": null,
+      "can_combine": true
+    },
+    "raw_text": "系所條件：理學院,工學院\n身份條件(家庭狀況)：不限\n應繳文件：欲申請本項獎助學金者，請至網址 https://drive.google.com/drive/folders/18uUzI7f5HhVEui6JnfJYVY_zQkXO5bOz?usp=sharing 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，逕寄至 地址：302新竹縣竹北市中和街155號 旺矽科技股份有限公司 人力資源部(註明人才培育獎學金申請) 。\n注意事項：本獎項具有權利義務性質，請審慎思考再予以申請。",
+    "needs_review": true
+  },
+  {
+    "id": "a17113-030",
+    "title": "台灣護理學會-會員獎學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a17113-030",
+    "category": "民間",
+    "deadline": "2026-09-30",
+    "amount": "不定",
+    "quota": "不定",
+    "apply_docs": "欲申請本項獎助學金者， 請至網址 https://www.act.e-twna.org.tw/ScholarshipWeb/Note/Note_List.aspx 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，進行線上申請。",
+    "submit_methods": [
+      "線上"
+    ],
+    "form_url": null,
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四",
+        "碩",
+        "博"
+      ],
+      "colleges": "all",
+      "departments": "all",
+      "identity": "all",
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 80,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": null,
+      "can_combine": true
+    },
+    "raw_text": "系所條件：不限\n應繳文件：欲申請本項獎助學金者， 請至網址 https://www.act.e-twna.org.tw/ScholarshipWeb/Note/Note_List.aspx 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，進行線上申請。",
     "needs_review": false
   },
   {
@@ -5227,6 +5307,40 @@
     "needs_review": false
   },
   {
+    "id": "c0388-060",
+    "title": "長興材料工業股份有限公司-長興獎助學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=c0388-060",
+    "category": "民間",
+    "deadline": "2026-09-24",
+    "amount": "每名30,000元",
+    "quota": "本校合計推薦4名",
+    "apply_docs": "1.申請書請至以下網址下載 https://drive.google.com/drive/folders/1R0puyQNKXOOKJ0XpwJh0ynrPnPtIewVH?usp=drive_link 2.在學證明(請至註冊組辦理申請)1份 3.學年成績單1份 4.未領其他獎學金證明(由生輔組統一出具) 5.戶口名簿影本(或全戶戶籍謄本)1份 6.專題報告一篇",
+    "submit_methods": null,
+    "form_url": null,
+    "eligibility": {
+      "year": [
+        "碩",
+        "博"
+      ],
+      "colleges": null,
+      "departments": null,
+      "identity": "all",
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 85,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": null,
+      "can_combine": false
+    },
+    "raw_text": "系所條件：化學所,化工所,材料所\n身份條件(家庭狀況)：不限\n應繳文件：1.申請書請至以下網址下載 https://drive.google.com/drive/folders/1R0puyQNKXOOKJ0XpwJh0ynrPnPtIewVH?usp=drive_link 2.在學證明(請至註冊組辦理申請)1份 3.學年成績單1份 4.未領其他獎學金證明(由生輔組統一出具) 5.戶口名簿影本(或全戶戶籍謄本)1份 6.專題報告一篇\n注意事項：1.本獎項將由系所推薦。 2.被推薦者不代表獲獎。",
+    "needs_review": true
+  },
+  {
     "id": "u0289-010",
     "title": "財團法人法治推廣服務基金會-獎學金",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=u0289-010",
@@ -5262,40 +5376,6 @@
       "can_combine": false
     },
     "raw_text": "系所條件：法律系,法律所\n身份條件(家庭狀況)：不限\n身份限制：不含新生\n其他條件：1.未領其他獎學金 2.大一生及碩博一生不能使用前一年級(高三/大四/碩二)成績申請\n應繳文件：1.申請書(請簽名及蓋章)1份 2.前一學年成績單1份 3.身分證正反面影本1份(一律使用A4) 4.在學證明1份(請至註冊組辦理)\n注意事項：1.每校至少1名獲獎生 2.不含新生",
-    "needs_review": true
-  },
-  {
-    "id": "c0388-060",
-    "title": "長興材料工業股份有限公司-長興獎助學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=c0388-060",
-    "category": "民間",
-    "deadline": "2026-09-24",
-    "amount": "每名30,000元",
-    "quota": "本校合計推薦4名",
-    "apply_docs": "1.申請書請至以下網址下載 https://drive.google.com/drive/folders/1R0puyQNKXOOKJ0XpwJh0ynrPnPtIewVH?usp=drive_link 2.在學證明(請至註冊組辦理申請)1份 3.學年成績單1份 4.未領其他獎學金證明(由生輔組統一出具) 5.戶口名簿影本(或全戶戶籍謄本)1份 6.專題報告一篇",
-    "submit_methods": null,
-    "form_url": null,
-    "eligibility": {
-      "year": [
-        "碩",
-        "博"
-      ],
-      "colleges": null,
-      "departments": null,
-      "identity": "all",
-      "economic_status": [
-        "無限制"
-      ],
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 85,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": null,
-      "can_combine": false
-    },
-    "raw_text": "系所條件：化學所,化工所,材料所\n身份條件(家庭狀況)：不限\n應繳文件：1.申請書請至以下網址下載 https://drive.google.com/drive/folders/1R0puyQNKXOOKJ0XpwJh0ynrPnPtIewVH?usp=drive_link 2.在學證明(請至註冊組辦理申請)1份 3.學年成績單1份 4.未領其他獎學金證明(由生輔組統一出具) 5.戶口名簿影本(或全戶戶籍謄本)1份 6.專題報告一篇\n注意事項：1.本獎項將由系所推薦。 2.被推薦者不代表獲獎。",
     "needs_review": true
   },
   {
@@ -5951,46 +6031,6 @@
     "needs_review": false
   },
   {
-    "id": "a16111-080",
-    "title": "財團法人育田社會福利慈善基金會-癌友家庭子女獎助學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a16111-080",
-    "category": "民間",
-    "deadline": "2026-09-20",
-    "amount": "每名20,000元",
-    "quota": "10名",
-    "apply_docs": "欲申請本項獎助學金者，請至網址 https://www.mercyland.org.tw/ 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，掛號逕寄至 33376桃園市龜山區文東五街37巷37號2樓 育田基金會，註明申請「獎助學金」。",
-    "submit_methods": [
-      "郵寄"
-    ],
-    "form_url": null,
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四"
-      ],
-      "colleges": "all",
-      "departments": "all",
-      "identity": "all",
-      "economic_status": [
-        "無限制"
-      ],
-      "special_conditions": [
-        "癌症家庭子女"
-      ],
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 70,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": null,
-      "can_combine": true
-    },
-    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：癌症家庭子女\n應繳文件：欲申請本項獎助學金者，請至網址 https://www.mercyland.org.tw/ 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，掛號逕寄至 33376桃園市龜山區文東五街37巷37號2樓 育田基金會，註明申請「獎助學金」。",
-    "needs_review": false
-  },
-  {
     "id": "a1293-060",
     "title": "華嚴蓮社-大專學生佛學慈孝獎學金",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a1293-060",
@@ -6030,6 +6070,46 @@
     },
     "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n身份限制：不含選修生,空中大學,社區大學\n其他條件：不限\n應繳文件：1.一律採用線上報名：請在https://www.huayencollege.org/index.php/scholarship/newest 網站，「慈孝獎學金」 項目下直接線上填寫報名表，列印申請結果頁面後簽章，附照片隨其他應繳文件寄出。 2.欲申請本項獎學金，請於申請期限前，備妥相關文件寄至收件地址:(100023) 台北市中正區濟南路二段44號 「華嚴蓮社大專學生佛學慈孝獎學金會」收",
     "needs_review": true
+  },
+  {
+    "id": "a16111-080",
+    "title": "財團法人育田社會福利慈善基金會-癌友家庭子女獎助學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a16111-080",
+    "category": "民間",
+    "deadline": "2026-09-20",
+    "amount": "每名20,000元",
+    "quota": "10名",
+    "apply_docs": "欲申請本項獎助學金者，請至網址 https://www.mercyland.org.tw/ 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，掛號逕寄至 33376桃園市龜山區文東五街37巷37號2樓 育田基金會，註明申請「獎助學金」。",
+    "submit_methods": [
+      "郵寄"
+    ],
+    "form_url": null,
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四"
+      ],
+      "colleges": "all",
+      "departments": "all",
+      "identity": "all",
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": [
+        "癌症家庭子女"
+      ],
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 70,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": null,
+      "can_combine": true
+    },
+    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：癌症家庭子女\n應繳文件：欲申請本項獎助學金者，請至網址 https://www.mercyland.org.tw/ 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，掛號逕寄至 33376桃園市龜山區文東五街37巷37號2樓 育田基金會，註明申請「獎助學金」。",
+    "needs_review": false
   },
   {
     "id": "a3288-301",
@@ -7171,6 +7251,44 @@
     "needs_review": true
   },
   {
+    "id": "a3388-501",
+    "title": "苗栗縣政府-清寒優秀學生獎學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a3388-501",
+    "category": "政府",
+    "deadline": "2026-09-11",
+    "amount": "每名8,000元",
+    "quota": "全國30名",
+    "apply_docs": "1.申請書(本人,家長,導師需蓋章)1份 2.前一學期成績單1份 3.戶口名簿影本1份(新式戶口名簿需申請現住人口詳細記事) 4.清寒證明1份(低收入戶或中低收入戶證明或特殊境遇家庭證明,或家庭遭遇變故,致生活陷於困難,經班導師認定並由學校出具書面證明者)",
+    "submit_methods": null,
+    "form_url": "https://sgd.adm.ncku.edu.tw/sch_file/a33表格/a3388-501申請表格.7z",
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四"
+      ],
+      "colleges": "all",
+      "departments": "all",
+      "identity": null,
+      "economic_status": [
+        "清寒"
+      ],
+      "special_conditions": null,
+      "region": [
+        "苗栗縣"
+      ],
+      "region_extra": true,
+      "region_raw": "設籍苗栗縣六個月以上",
+      "gpa_min": 80,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": "1.未領其他獎學金及未享公費 2.操行未受記過處分者 3.一年級新生自第二學期始得提出申請",
+      "can_combine": false
+    },
+    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：清寒生\n身份限制：不含研究所、實習生、進修專校\n其他條件：1.未領其他獎學金及未享公費 2.操行未受記過處分者 3.一年級新生自第二學期始得提出申請\n區域條件：設籍苗栗縣六個月以上\n應繳文件：1.申請書(本人,家長,導師需蓋章)1份 2.前一學期成績單1份 3.戶口名簿影本1份(新式戶口名簿需申請現住人口詳細記事) 4.清寒證明1份(低收入戶或中低收入戶證明或特殊境遇家庭證明,或家庭遭遇變故,致生活陷於困難,經班導師認定並由學校出具書面證明者)\n注意事項：1.免修體育者請出示證明。 2.依規定，若由村里長出具之清寒證明，視同證件不符。 3.證明文件如為影本,請加蓋[和正本相符] 戳章及[承辦人]職章。 4.原住民及新住民學生學業成績為75分，且每科及格即可申請。 5.獎學金優先以申請人為低收入戶、中低收入戶及特殊境遇家庭學生之順序發給，相同身分者，再依學業及操行成績平均分數高低優先發給。",
+    "needs_review": true
+  },
+  {
     "id": "a3388-401",
     "title": "新竹縣政府-清寒優秀學生獎學金",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a3388-401",
@@ -7209,44 +7327,6 @@
     },
     "raw_text": "系所條件：不限\n身份條件(家庭狀況)：清寒生\n其他條件：1.未享公費及未領其他獎學金。 2.含新生。 3.設籍新竹縣六個月以上。\n區域條件：設籍新竹縣\n應繳文件：1.申請書1份 2.前學期成績單1份 3.戶口名簿影本 4.清寒證明1份(由村里長開具) 5.在學證明1份(請至註冊組申請)\n注意事項：新生上學期成績證明以原畢業學校成績單及入學考試成績單申請",
     "needs_review": false
-  },
-  {
-    "id": "a3388-501",
-    "title": "苗栗縣政府-清寒優秀學生獎學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a3388-501",
-    "category": "政府",
-    "deadline": "2026-09-11",
-    "amount": "每名8,000元",
-    "quota": "全國30名",
-    "apply_docs": "1.申請書(本人,家長,導師需蓋章)1份 2.前一學期成績單1份 3.戶口名簿影本1份(新式戶口名簿需申請現住人口詳細記事) 4.清寒證明1份(低收入戶或中低收入戶證明或特殊境遇家庭證明,或家庭遭遇變故,致生活陷於困難,經班導師認定並由學校出具書面證明者)",
-    "submit_methods": null,
-    "form_url": "https://sgd.adm.ncku.edu.tw/sch_file/a33表格/a3388-501申請表格.7z",
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四"
-      ],
-      "colleges": "all",
-      "departments": "all",
-      "identity": null,
-      "economic_status": [
-        "清寒"
-      ],
-      "special_conditions": null,
-      "region": [
-        "苗栗縣"
-      ],
-      "region_extra": true,
-      "region_raw": "設籍苗栗縣六個月以上",
-      "gpa_min": 80,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": "1.未領其他獎學金及未享公費 2.操行未受記過處分者 3.一年級新生自第二學期始得提出申請",
-      "can_combine": false
-    },
-    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：清寒生\n身份限制：不含研究所、實習生、進修專校\n其他條件：1.未領其他獎學金及未享公費 2.操行未受記過處分者 3.一年級新生自第二學期始得提出申請\n區域條件：設籍苗栗縣六個月以上\n應繳文件：1.申請書(本人,家長,導師需蓋章)1份 2.前一學期成績單1份 3.戶口名簿影本1份(新式戶口名簿需申請現住人口詳細記事) 4.清寒證明1份(低收入戶或中低收入戶證明或特殊境遇家庭證明,或家庭遭遇變故,致生活陷於困難,經班導師認定並由學校出具書面證明者)\n注意事項：1.免修體育者請出示證明。 2.依規定，若由村里長出具之清寒證明，視同證件不符。 3.證明文件如為影本,請加蓋[和正本相符] 戳章及[承辦人]職章。 4.原住民及新住民學生學業成績為75分，且每科及格即可申請。 5.獎學金優先以申請人為低收入戶、中低收入戶及特殊境遇家庭學生之順序發給，相同身分者，再依學業及操行成績平均分數高低優先發給。",
-    "needs_review": true
   },
   {
     "id": "a4388-013",
@@ -7321,18 +7401,15 @@
     "needs_review": true
   },
   {
-    "id": "a16114-080",
-    "title": "財團法人大鵬科技慈善基金會-獎助學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a16114-080",
+    "id": "a16114-060",
+    "title": "財團法人建準慈善基金會-清寒獎助學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a16114-060",
     "category": "民間",
     "deadline": "2026-09-11",
-    "amount": "每名15,000元",
-    "quota": "全國10名",
-    "apply_docs": "欲申請本項獎助學金者，請至網址 https://drive.google.com/drive/folders/1N6d4ddWEiTbzIHDhaUcqUiJv3FAhY2Le 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，逕寄至 收件地址： (114065)台北市內湖區新湖二路 250 巷 1 號 6 樓 電子郵件： climaxctcf@climaxtcf.com 電話： 02-87914955 傳真： 02-87913175",
-    "submit_methods": [
-      "E-mail",
-      "郵寄"
-    ],
+    "amount": "每名10,000元",
+    "quota": "本校至多30名",
+    "apply_docs": "1.申請表1份(請至下列網址參閱申請辦法、申請書: https://drive.google.com/drive/folders/1jgE8e646xYCcrWCzAkRleYQLvuRux44l) 2.成績單(請至註冊組辦理)1份 3.低收入證明、中低收入戶證明、特殊境遇家庭證明或經里長出具清寒證明(擇一申請)1份。 4.全戶戶籍謄本(記事欄要公開)或新式戶口名簿(詳記)1份 5.個人資料告知暨同意書1份",
+    "submit_methods": null,
     "form_url": null,
     "eligibility": {
       "year": [
@@ -7345,18 +7422,18 @@
       "departments": "all",
       "identity": "all",
       "economic_status": [
-        "無限制"
+        "清寒"
       ],
       "special_conditions": null,
       "region": "all",
       "region_extra": false,
       "region_raw": null,
-      "gpa_min": 70,
-      "conduct_note": "操行成績需達 75 分",
-      "other_requirements": null,
-      "can_combine": true
+      "gpa_min": 75,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": "就讀科系:機械系、材料系、水利系、工科系、航太系、電機系、資工系、工設系",
+      "can_combine": false
     },
-    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n應繳文件：欲申請本項獎助學金者，請至網址 https://drive.google.com/drive/folders/1N6d4ddWEiTbzIHDhaUcqUiJv3FAhY2Le 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，逕寄至 收件地址： (114065)台北市內湖區新湖二路 250 巷 1 號 6 樓 電子郵件： climaxctcf@climaxtcf.com 電話： 02-87914955 傳真： 02-87913175\n注意事項：第二階段： 依申請人檢附之資料實質審查，並配合本基金會評估是否進行家庭訪視。",
+    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：清寒生\n其他條件：就讀科系:機械系、材料系、水利系、工科系、航太系、電機系、資工系、工設系\n應繳文件：1.申請表1份(請至下列網址參閱申請辦法、申請書: https://drive.google.com/drive/folders/1jgE8e646xYCcrWCzAkRleYQLvuRux44l) 2.成績單(請至註冊組辦理)1份 3.低收入證明、中低收入戶證明、特殊境遇家庭證明或經里長出具清寒證明(擇一申請)1份。 4.全戶戶籍謄本(記事欄要公開)或新式戶口名簿(詳記)1份 5.個人資料告知暨同意書1份\n注意事項：【再次提醒】辦法第肆條：已領它項獎學金者不得申請本項獎學金。",
     "needs_review": false
   },
   {
@@ -7474,15 +7551,18 @@
     "needs_review": true
   },
   {
-    "id": "a16114-060",
-    "title": "財團法人建準慈善基金會-清寒獎助學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a16114-060",
+    "id": "a16114-080",
+    "title": "財團法人大鵬科技慈善基金會-獎助學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a16114-080",
     "category": "民間",
     "deadline": "2026-09-11",
-    "amount": "每名10,000元",
-    "quota": "本校至多30名",
-    "apply_docs": "1.申請表1份(請至下列網址參閱申請辦法、申請書: https://drive.google.com/drive/folders/1jgE8e646xYCcrWCzAkRleYQLvuRux44l) 2.成績單(請至註冊組辦理)1份 3.低收入證明、中低收入戶證明、特殊境遇家庭證明或經里長出具清寒證明(擇一申請)1份。 4.全戶戶籍謄本(記事欄要公開)或新式戶口名簿(詳記)1份 5.個人資料告知暨同意書1份",
-    "submit_methods": null,
+    "amount": "每名15,000元",
+    "quota": "全國10名",
+    "apply_docs": "欲申請本項獎助學金者，請至網址 https://drive.google.com/drive/folders/1N6d4ddWEiTbzIHDhaUcqUiJv3FAhY2Le 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，逕寄至 收件地址： (114065)台北市內湖區新湖二路 250 巷 1 號 6 樓 電子郵件： climaxctcf@climaxtcf.com 電話： 02-87914955 傳真： 02-87913175",
+    "submit_methods": [
+      "E-mail",
+      "郵寄"
+    ],
     "form_url": null,
     "eligibility": {
       "year": [
@@ -7495,18 +7575,18 @@
       "departments": "all",
       "identity": "all",
       "economic_status": [
-        "清寒"
+        "無限制"
       ],
       "special_conditions": null,
       "region": "all",
       "region_extra": false,
       "region_raw": null,
-      "gpa_min": 75,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": "就讀科系:機械系、材料系、水利系、工科系、航太系、電機系、資工系、工設系",
-      "can_combine": false
+      "gpa_min": 70,
+      "conduct_note": "操行成績需達 75 分",
+      "other_requirements": null,
+      "can_combine": true
     },
-    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：清寒生\n其他條件：就讀科系:機械系、材料系、水利系、工科系、航太系、電機系、資工系、工設系\n應繳文件：1.申請表1份(請至下列網址參閱申請辦法、申請書: https://drive.google.com/drive/folders/1jgE8e646xYCcrWCzAkRleYQLvuRux44l) 2.成績單(請至註冊組辦理)1份 3.低收入證明、中低收入戶證明、特殊境遇家庭證明或經里長出具清寒證明(擇一申請)1份。 4.全戶戶籍謄本(記事欄要公開)或新式戶口名簿(詳記)1份 5.個人資料告知暨同意書1份\n注意事項：【再次提醒】辦法第肆條：已領它項獎學金者不得申請本項獎學金。",
+    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n應繳文件：欲申請本項獎助學金者，請至網址 https://drive.google.com/drive/folders/1N6d4ddWEiTbzIHDhaUcqUiJv3FAhY2Le 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，逕寄至 收件地址： (114065)台北市內湖區新湖二路 250 巷 1 號 6 樓 電子郵件： climaxctcf@climaxtcf.com 電話： 02-87914955 傳真： 02-87913175\n注意事項：第二階段： 依申請人檢附之資料實質審查，並配合本基金會評估是否進行家庭訪視。",
     "needs_review": false
   },
   {
@@ -7763,6 +7843,46 @@
     "needs_review": true
   },
   {
+    "id": "e0088-070",
+    "title": "財團法人潘文淵文教基金會-獎學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=e0088-070",
+    "category": "民間",
+    "deadline": "2026-09-11",
+    "amount": "大學部每名25,000元、碩士每名50,000元、博士每名100,000元",
+    "quota": "本校大學部3名,碩士2名,博士1名",
+    "apply_docs": "1.本校申請書1份 2.在學證明1份(請至註冊組申請) 3.成績單1份(大學部請繳交具有班排名成績單) 4.自傳1份 5.研究成果1份(必備)(碩博生請務必繳交，以利電資學院審查)",
+    "submit_methods": [
+      "親送"
+    ],
+    "form_url": "https://sgd.adm.ncku.edu.tw/sch_file/e00表格/e0088-070申請表格.7z",
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四",
+        "碩",
+        "博"
+      ],
+      "colleges": null,
+      "departments": null,
+      "identity": null,
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 60,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": "1.大學部學業成績優良並在班內前四分之一以內者。 2.未領其他獎學金。",
+      "can_combine": false
+    },
+    "raw_text": "系所條件：電機資訊學院\n身份條件(家庭狀況)：不限\n身份限制：不含新生\n其他條件：1.大學部學業成績優良並在班內前四分之一以內者。 2.未領其他獎學金。\n應繳文件：1.本校申請書1份 2.在學證明1份(請至註冊組申請) 3.成績單1份(大學部請繳交具有班排名成績單) 4.自傳1份 5.研究成果1份(必備)(碩博生請務必繳交，以利電資學院審查)\n注意事項：1.獎學金之獎助為期一年，期滿後得繼續申請。 2.本項獎學金彙整後，將送至由電機資訊學院推薦。一經推薦不得申請其他單位所提供的獎學金。 3.需經電機資訊學院推薦。",
+    "needs_review": true
+  },
+  {
     "id": "a4388-027",
     "title": "教育部接受捐助獎學基金會-聯合獎學金",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a4388-027",
@@ -7839,86 +7959,6 @@
     "needs_review": true
   },
   {
-    "id": "e0088-070",
-    "title": "財團法人潘文淵文教基金會-獎學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=e0088-070",
-    "category": "民間",
-    "deadline": "2026-09-11",
-    "amount": "大學部每名25,000元、碩士每名50,000元、博士每名100,000元",
-    "quota": "本校大學部3名,碩士2名,博士1名",
-    "apply_docs": "1.本校申請書1份 2.在學證明1份(請至註冊組申請) 3.成績單1份(大學部請繳交具有班排名成績單) 4.自傳1份 5.研究成果1份(必備)(碩博生請務必繳交，以利電資學院審查)",
-    "submit_methods": [
-      "親送"
-    ],
-    "form_url": "https://sgd.adm.ncku.edu.tw/sch_file/e00表格/e0088-070申請表格.7z",
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四",
-        "碩",
-        "博"
-      ],
-      "colleges": null,
-      "departments": null,
-      "identity": null,
-      "economic_status": [
-        "無限制"
-      ],
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 60,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": "1.大學部學業成績優良並在班內前四分之一以內者。 2.未領其他獎學金。",
-      "can_combine": false
-    },
-    "raw_text": "系所條件：電機資訊學院\n身份條件(家庭狀況)：不限\n身份限制：不含新生\n其他條件：1.大學部學業成績優良並在班內前四分之一以內者。 2.未領其他獎學金。\n應繳文件：1.本校申請書1份 2.在學證明1份(請至註冊組申請) 3.成績單1份(大學部請繳交具有班排名成績單) 4.自傳1份 5.研究成果1份(必備)(碩博生請務必繳交，以利電資學院審查)\n注意事項：1.獎學金之獎助為期一年，期滿後得繼續申請。 2.本項獎學金彙整後，將送至由電機資訊學院推薦。一經推薦不得申請其他單位所提供的獎學金。 3.需經電機資訊學院推薦。",
-    "needs_review": true
-  },
-  {
-    "id": "a3388-101",
-    "title": "基隆市政府-清寒優秀學生獎學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a3388-101",
-    "category": "政府",
-    "deadline": "2026-09-11",
-    "amount": "每名5,000元",
-    "quota": "全國35名",
-    "apply_docs": "1.申請書1份 2.成績單書1份 (各科成績須65分以上) 3.獎懲證明1份(本組協助提供，學生無須辦理) 4.在學證明1份(請至註冊組辦理) 5.戶口名簿影本1份 6.低收入戶、中低收入戶或其他家境清寒或家庭遭遇變故致生活陷於困難證明。 7.未享公費証明(由本組統一出具)",
-    "submit_methods": null,
-    "form_url": "https://sgd.adm.ncku.edu.tw/sch_file/a33表格/a3388-101申請表格.7z",
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四",
-        "碩",
-        "博"
-      ],
-      "colleges": "all",
-      "departments": "all",
-      "identity": "all",
-      "economic_status": [
-        "清寒"
-      ],
-      "special_conditions": null,
-      "region": [
-        "基隆市"
-      ],
-      "region_extra": true,
-      "region_raw": "設籍基隆市六個月以上",
-      "gpa_min": 80,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": null,
-      "can_combine": false
-    },
-    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：清寒生\n區域條件：設籍基隆市六個月以上\n應繳文件：1.申請書1份 2.成績單書1份 (各科成績須65分以上) 3.獎懲證明1份(本組協助提供，學生無須辦理) 4.在學證明1份(請至註冊組辦理) 5.戶口名簿影本1份 6.低收入戶、中低收入戶或其他家境清寒或家庭遭遇變故致生活陷於困難證明。 7.未享公費証明(由本組統一出具)\n注意事項：各科成績65分以上",
-    "needs_review": false
-  },
-  {
     "id": "a4191-010",
     "title": "財團法人羅慧夫顱顏基金會-得福獎助學金",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a4191-010",
@@ -7961,25 +8001,24 @@
     "needs_review": false
   },
   {
-    "id": "a15103-030",
-    "title": "財團法人台灣兒童暨家庭扶助基金會-「韌世代」獎助學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a15103-030",
-    "category": "民間",
+    "id": "a3388-101",
+    "title": "基隆市政府-清寒優秀學生獎學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a3388-101",
+    "category": "政府",
     "deadline": "2026-09-11",
-    "amount": "每名20,000元",
-    "quota": "不定。",
-    "apply_docs": "欲申請本項獎助學金者，請至網址 https://www.ccf.org.tw/ 下載申請表格以及參閱申請辦法， 並請於申請期限前，備妥相關資料逕寄至申請人戶籍所在地之家扶中心申請(可至網址https://www.ccf.org.tw/ 查詢各地家扶中心所在地)。",
-    "submit_methods": [
-      "郵寄"
-    ],
-    "form_url": null,
+    "amount": "每名5,000元",
+    "quota": "全國35名",
+    "apply_docs": "1.申請書1份 2.成績單書1份 (各科成績須65分以上) 3.獎懲證明1份(本組協助提供，學生無須辦理) 4.在學證明1份(請至註冊組辦理) 5.戶口名簿影本1份 6.低收入戶、中低收入戶或其他家境清寒或家庭遭遇變故致生活陷於困難證明。 7.未享公費証明(由本組統一出具)",
+    "submit_methods": null,
+    "form_url": "https://sgd.adm.ncku.edu.tw/sch_file/a33表格/a3388-101申請表格.7z",
     "eligibility": {
       "year": [
         "大一",
         "大二",
         "大三",
         "大四",
-        "碩"
+        "碩",
+        "博"
       ],
       "colleges": "all",
       "departments": "all",
@@ -7988,15 +8027,17 @@
         "清寒"
       ],
       "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 75,
+      "region": [
+        "基隆市"
+      ],
+      "region_extra": true,
+      "region_raw": "設籍基隆市六個月以上",
+      "gpa_min": 80,
       "conduct_note": "操行成績需達 80 分",
-      "other_requirements": "1.領取本項獎助學金之同學，需於學期結束後，繳交學習分享信。",
-      "can_combine": true
+      "other_requirements": null,
+      "can_combine": false
     },
-    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：清寒生\n其他條件：1.領取本項獎助學金之同學，需於學期結束後，繳交學習分享信。\n應繳文件：欲申請本項獎助學金者，請至網址 https://www.ccf.org.tw/ 下載申請表格以及參閱申請辦法， 並請於申請期限前，備妥相關資料逕寄至申請人戶籍所在地之家扶中心申請(可至網址https://www.ccf.org.tw/ 查詢各地家扶中心所在地)。",
+    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：清寒生\n區域條件：設籍基隆市六個月以上\n應繳文件：1.申請書1份 2.成績單書1份 (各科成績須65分以上) 3.獎懲證明1份(本組協助提供，學生無須辦理) 4.在學證明1份(請至註冊組辦理) 5.戶口名簿影本1份 6.低收入戶、中低收入戶或其他家境清寒或家庭遭遇變故致生活陷於困難證明。 7.未享公費証明(由本組統一出具)\n注意事項：各科成績65分以上",
     "needs_review": false
   },
   {
@@ -8042,6 +8083,45 @@
     "needs_review": false
   },
   {
+    "id": "a15103-030",
+    "title": "財團法人台灣兒童暨家庭扶助基金會-「韌世代」獎助學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a15103-030",
+    "category": "民間",
+    "deadline": "2026-09-11",
+    "amount": "每名20,000元",
+    "quota": "不定。",
+    "apply_docs": "欲申請本項獎助學金者，請至網址 https://www.ccf.org.tw/ 下載申請表格以及參閱申請辦法， 並請於申請期限前，備妥相關資料逕寄至申請人戶籍所在地之家扶中心申請(可至網址https://www.ccf.org.tw/ 查詢各地家扶中心所在地)。",
+    "submit_methods": [
+      "郵寄"
+    ],
+    "form_url": null,
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四",
+        "碩"
+      ],
+      "colleges": "all",
+      "departments": "all",
+      "identity": "all",
+      "economic_status": [
+        "清寒"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 75,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": "1.領取本項獎助學金之同學，需於學期結束後，繳交學習分享信。",
+      "can_combine": true
+    },
+    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：清寒生\n其他條件：1.領取本項獎助學金之同學，需於學期結束後，繳交學習分享信。\n應繳文件：欲申請本項獎助學金者，請至網址 https://www.ccf.org.tw/ 下載申請表格以及參閱申請辦法， 並請於申請期限前，備妥相關資料逕寄至申請人戶籍所在地之家扶中心申請(可至網址https://www.ccf.org.tw/ 查詢各地家扶中心所在地)。",
+    "needs_review": false
+  },
+  {
     "id": "a43102-070",
     "title": "教育部接受捐助獎學基金會-張紹昌先生、張美琳女士獎學金",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a43102-070",
@@ -8080,44 +8160,6 @@
     "needs_review": true
   },
   {
-    "id": "a4388-052",
-    "title": "教育部接受捐助獎學基金會-財團法人感恩社會福利基金會清寒優秀學生公益活動獎助學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a4388-052",
-    "category": "政府",
-    "deadline": "2026-09-11",
-    "amount": "研究所每名40,000元、大學部每名32,000元",
-    "quota": "研究所全國10名、大學部全國30名",
-    "apply_docs": "1.申請表1份(共6張,記得簽名) 請至雲端網址下載專屬感恩基金會申請表格https://drive.google.com/drive/folders/1diD7CgK6j12kAABVPjq1ef36ETXNFLpV 2.學生證正反面影本1份(請黏貼於申請表，請至註冊組加蓋註冊章)，或在學證明(請至註冊組辦理)。 3.個人資料提供同意書1份 4.資訊不公開聲明書 5.成績單1份 6.志工服務達60小時相關證明1份(必備條件) 7.低收入戶或中低收入戶1份(具備條件者請提供，並請黏貼於申請表) 8.身心障礙手冊影本1份(具備條件者請提供，並請黏貼於申請表)",
-    "submit_methods": null,
-    "form_url": null,
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四",
-        "碩",
-        "博"
-      ],
-      "colleges": "all",
-      "departments": "all",
-      "identity": null,
-      "economic_status": [
-        "無限制"
-      ],
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 80,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": "1.需具備志工服務達60小時以上。 2.應屆畢業生者，由畢業學校送件。 3.轉校學生、插班學生，由原學校送件。",
-      "can_combine": false
-    },
-    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n身份限制：不含新生\n其他條件：1.需具備志工服務達60小時以上。 2.應屆畢業生者，由畢業學校送件。 3.轉校學生、插班學生，由原學校送件。\n應繳文件：1.申請表1份(共6張,記得簽名) 請至雲端網址下載專屬感恩基金會申請表格https://drive.google.com/drive/folders/1diD7CgK6j12kAABVPjq1ef36ETXNFLpV 2.學生證正反面影本1份(請黏貼於申請表，請至註冊組加蓋註冊章)，或在學證明(請至註冊組辦理)。 3.個人資料提供同意書1份 4.資訊不公開聲明書 5.成績單1份 6.志工服務達60小時相關證明1份(必備條件) 7.低收入戶或中低收入戶1份(具備條件者請提供，並請黏貼於申請表) 8.身心障礙手冊影本1份(具備條件者請提供，並請黏貼於申請表)\n注意事項：1.每位學生最多申請二項獎金，最多以獲配乙項獎學金為限 2.如有低收入戶、清寒、父母雙亡等重大變故等亦可提出相關證明",
-    "needs_review": true
-  },
-  {
     "id": "a4388-042",
     "title": "教育部接受捐助獎學基金會-彭清貴暨呂蜜老師清寒弱勢獎學金",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a4388-042",
@@ -8153,6 +8195,44 @@
       "can_combine": false
     },
     "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n身份限制：不含新生\n其他條件：1.清寒生,單親,特殊教育學生優先。 2.應屆畢業生者，由畢業學校送件。 3.轉校學生、插班學生，由原學校送件。\n應繳文件：1.申請表1份(共4張,記得簽名) 請至雲端網址下載申請表格https://drive.google.com/drive/folders/1diD7CgK6j12kAABVPjq1ef36ETXNFLpV 2.學生證正反面影本1份(請黏貼於申請表，請至註冊組加蓋註冊章)，或在學證明(請至註冊組辦理)。 3.個人資料提供同意書1份 4.資訊不公開聲明書 5.成績單1份 6.低收入戶或中低收入戶1份(具備條件者請提供，並請黏貼於申請表) 7.身心障礙手冊影本1份(具備條件者請提供，並請黏貼於申請表)\n注意事項：1.每位學生最多申請二項獎金，最多以獲配乙項獎學金為限。",
+    "needs_review": true
+  },
+  {
+    "id": "a4388-052",
+    "title": "教育部接受捐助獎學基金會-財團法人感恩社會福利基金會清寒優秀學生公益活動獎助學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a4388-052",
+    "category": "政府",
+    "deadline": "2026-09-11",
+    "amount": "研究所每名40,000元、大學部每名32,000元",
+    "quota": "研究所全國10名、大學部全國30名",
+    "apply_docs": "1.申請表1份(共6張,記得簽名) 請至雲端網址下載專屬感恩基金會申請表格https://drive.google.com/drive/folders/1diD7CgK6j12kAABVPjq1ef36ETXNFLpV 2.學生證正反面影本1份(請黏貼於申請表，請至註冊組加蓋註冊章)，或在學證明(請至註冊組辦理)。 3.個人資料提供同意書1份 4.資訊不公開聲明書 5.成績單1份 6.志工服務達60小時相關證明1份(必備條件) 7.低收入戶或中低收入戶1份(具備條件者請提供，並請黏貼於申請表) 8.身心障礙手冊影本1份(具備條件者請提供，並請黏貼於申請表)",
+    "submit_methods": null,
+    "form_url": null,
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四",
+        "碩",
+        "博"
+      ],
+      "colleges": "all",
+      "departments": "all",
+      "identity": null,
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 80,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": "1.需具備志工服務達60小時以上。 2.應屆畢業生者，由畢業學校送件。 3.轉校學生、插班學生，由原學校送件。",
+      "can_combine": false
+    },
+    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n身份限制：不含新生\n其他條件：1.需具備志工服務達60小時以上。 2.應屆畢業生者，由畢業學校送件。 3.轉校學生、插班學生，由原學校送件。\n應繳文件：1.申請表1份(共6張,記得簽名) 請至雲端網址下載專屬感恩基金會申請表格https://drive.google.com/drive/folders/1diD7CgK6j12kAABVPjq1ef36ETXNFLpV 2.學生證正反面影本1份(請黏貼於申請表，請至註冊組加蓋註冊章)，或在學證明(請至註冊組辦理)。 3.個人資料提供同意書1份 4.資訊不公開聲明書 5.成績單1份 6.志工服務達60小時相關證明1份(必備條件) 7.低收入戶或中低收入戶1份(具備條件者請提供，並請黏貼於申請表) 8.身心障礙手冊影本1份(具備條件者請提供，並請黏貼於申請表)\n注意事項：1.每位學生最多申請二項獎金，最多以獲配乙項獎學金為限 2.如有低收入戶、清寒、父母雙亡等重大變故等亦可提出相關證明",
     "needs_review": true
   },
   {
@@ -11655,86 +11735,6 @@
     },
     "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n其他條件：1.前一學年度曾修習外交、國際公法、國際私法、國際關係、國際政治、國治經貿、國際傳播、區域研究、兩岸關係、比較政府、比較政治、外文等相關課程5門以上，另如選修與全球化有關之課程，可抵充上開規定至多2門。 2.參與國際會議、擔任本部或非政府組織(NGO)志工、青年大使(或外交實習生)之經驗者優先。\n應繳文件：1.申請表及初審合格學生名冊各1份(請填妥相關資料)請至以下網址下載申請表格及初審合格名冊 https://drive.google.com/drive/folders/1Z9Tsa8HHFs4f_bHw2Hyi15RxoEb4ZCxG?usp=drive_link 2.成績單1份(請繳交有班排名成績單) 3.在學證明1份 4.自傳1份(內容含自我規劃及志向說明) 5.五千字專題報告(內容需與國際關係，外交或全球化等議題相關，格式不拘) 6.教授推薦函2份 7.語言證明(若曾通過外語檢定/測驗,請提供成績證明文件影本)",
     "needs_review": false
-  },
-  {
-    "id": "a17107-010",
-    "title": "社團法人中華民國隧道協會-福清青年獎學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a17107-010",
-    "category": "民間",
-    "deadline": "2025-12-31",
-    "amount": "每名30,000元",
-    "quota": "全國10名",
-    "apply_docs": "1.最近脫帽半身2吋照片一 張(貼妥於推薦書上)。 2.隧道工程、地下空間工程、工程地質 、土木施工學等與隧道相關課程學分證明及課綱資料。 3.推薦書1式乙份( 推薦書格式如附件)。 4.自薦資料乙份，內容應包含（限2頁A4或三分鐘影片）： (1)隧道相關經驗(2)對隧道工程之期許及展望(3)為何我應得到此獎學金",
-    "submit_methods": [
-      "線上"
-    ],
-    "form_url": "https://sgd.adm.ncku.edu.tw/sch_file/a17表格/a17107-010申請表格.7z",
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四",
-        "碩",
-        "博"
-      ],
-      "colleges": null,
-      "departments": null,
-      "identity": "all",
-      "economic_status": [
-        "無限制"
-      ],
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 60,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": "1.土木、水利、地質、營建、資源工程等工程相關學系三年級以上獲研究所學生。 2.曾修習 隧道工程、地下空間工程、工程地 質、土木施工學等與隧道相關課程並取得學分者。",
-      "can_combine": true
-    },
-    "raw_text": "系所條件：工學院,規劃與設學院,理學院\n身份條件(家庭狀況)：不限\n其他條件：1.土木、水利、地質、營建、資源工程等工程相關學系三年級以上獲研究所學生。 2.曾修習 隧道工程、地下空間工程、工程地 質、土木施工學等與隧道相關課程並取得學分者。\n應繳文件：1.最近脫帽半身2吋照片一 張(貼妥於推薦書上)。 2.隧道工程、地下空間工程、工程地質 、土木施工學等與隧道相關課程學分證明及課綱資料。 3.推薦書1式乙份( 推薦書格式如附件)。 4.自薦資料乙份，內容應包含（限2頁A4或三分鐘影片）： (1)隧道相關經驗(2)對隧道工程之期許及展望(3)為何我應得到此獎學金\n注意事項：相關申請資訊 請至 https://ctta.org/zh-TW 參閱及線上雲端申請。",
-    "needs_review": true
-  },
-  {
-    "id": "a13113-050",
-    "title": "國立成功大學VP foundation許定烽余惠順獎學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a13113-050",
-    "category": "校內",
-    "deadline": "2025-12-05",
-    "amount": "美金2000【以當年度捐贈金額扣除相關手續費用，轉換為新臺幣（依當時匯率）之數額為準】",
-    "quota": "1名",
-    "apply_docs": "1.申請書。 2.成績單。 3.班排名證明書(無班排名者免附)。 4.在學證明。 5.學生本人郵局存摺正面影本 。 【請備妥以上文件，上傳至 google 表單(網址：https://forms.gle/ibiDtiqRghHuM1UP8) ，勿繳交紙本。】",
-    "submit_methods": [
-      "郵寄"
-    ],
-    "form_url": "https://sgd.adm.ncku.edu.tw/sch_file/a13表格/a13113-050申請表格.7z",
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四",
-        "碩",
-        "博"
-      ],
-      "colleges": null,
-      "departments": null,
-      "identity": null,
-      "economic_status": [
-        "無限制"
-      ],
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 0,
-      "conduct_note": "操行成績需達 85 分",
-      "other_requirements": "113學年在就讀系所班排名平均達前 30 %",
-      "can_combine": true
-    },
-    "raw_text": "系所條件：生物科學與科技學院、醫學院\n身份條件(家庭狀況)：不限\n身份限制：不含新生、休學生、延畢生及前一學期就讀他校者\n其他條件：113學年在就讀系所班排名平均達前 30 %\n區域條件：不限\n應繳文件：1.申請書。 2.成績單。 3.班排名證明書(無班排名者免附)。 4.在學證明。 5.學生本人郵局存摺正面影本 。 【請備妥以上文件，上傳至 google 表單(網址：https://forms.gle/ibiDtiqRghHuM1UP8) ，勿繳交紙本。】\n注意事項：1. 審查方式：依前一學年班排名平均高低，擇優核給 2.上網填報日期：114年11月05日至114年12月05日 中午12:00止)",
-    "needs_review": true
   },
   {
     "id": "a16114-110",
@@ -15323,44 +15323,6 @@
     "needs_review": false
   },
   {
-    "id": "h0695-010",
-    "title": "財團法人上海商業儲蓄銀行文教基金會-獎學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=h0695-010",
-    "category": "民間",
-    "deadline": "2022-09-16",
-    "amount": "不定",
-    "quota": "不定",
-    "apply_docs": "1.申請書1份(請申請人須簽名及蓋章,系主任亦須簽名及蓋章) 2.匯款資料同意書(請黏貼身分證、學生證正面、存摺封面影本) 3.成績單1份 4.在學證明(請至註冊組蓋已註冊章) 5.清寒證明1份(若有需要請繳交清寒證明)",
-    "submit_methods": null,
-    "form_url": null,
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四",
-        "碩",
-        "博"
-      ],
-      "colleges": null,
-      "departments": null,
-      "identity": null,
-      "economic_status": [
-        "無限制"
-      ],
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 80,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": "未領其他獎學金",
-      "can_combine": false
-    },
-    "raw_text": "系所條件：經濟系,環工系,環工所,水利系,資工所,數學系,數學所,數據所,財金所\n身份條件(家庭狀況)：不限\n身份限制：不含新生\n其他條件：未領其他獎學金\n應繳文件：1.申請書1份(請申請人須簽名及蓋章,系主任亦須簽名及蓋章) 2.匯款資料同意書(請黏貼身分證、學生證正面、存摺封面影本) 3.成績單1份 4.在學證明(請至註冊組蓋已註冊章) 5.清寒證明1份(若有需要請繳交清寒證明)\n注意事項：由系辦各自辦理推薦作業，並將推薦學生資料送回生輔組。",
-    "needs_review": true
-  },
-  {
     "id": "2222222222",
     "title": "國立成功大學清寒學生就學獎補助(僑外生)",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=2222222222",
@@ -15400,6 +15362,44 @@
     },
     "raw_text": "系所條件：不限\n身份條件(家庭狀況)：具有僑生身分,具有外籍生身分\n其他條件：1.每學期核定人數，依校內核定預算經費內支給。 2.大學部成績65分(含)以上,研究生成績75分(含)以上。\n應繳文件：1.本獎項使用上網填報GOOGLE表單：https://forms.gle/5dgdADkGTRwTLtUi8 請依表單題號說明，上傳全部所需資料檔案內容。(上傳內容須清晰) 2.清寒證明正本須繳交紙本至生輔組。\n注意事項：1.本獎項不得與本校研究所優秀僑生獎學金、優秀僑生獎助學金與優秀國際學生獎助學金重複領取， 審查擇優1項。每學期核定人數，依校內核定預算經費內支給。 2.依新修正辦法，自101年第一學期起，若無法提供清寒證明，不接受老師或系主任證明。請至網址http://www.cc.ncku.edu.tw/rule/content.php?sn=254詳閱辦法第六條規定。 3.上網填報日期：111年08月08日至111年09月16日12:00PM止。",
     "needs_review": false
+  },
+  {
+    "id": "h0695-010",
+    "title": "財團法人上海商業儲蓄銀行文教基金會-獎學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=h0695-010",
+    "category": "民間",
+    "deadline": "2022-09-16",
+    "amount": "不定",
+    "quota": "不定",
+    "apply_docs": "1.申請書1份(請申請人須簽名及蓋章,系主任亦須簽名及蓋章) 2.匯款資料同意書(請黏貼身分證、學生證正面、存摺封面影本) 3.成績單1份 4.在學證明(請至註冊組蓋已註冊章) 5.清寒證明1份(若有需要請繳交清寒證明)",
+    "submit_methods": null,
+    "form_url": null,
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四",
+        "碩",
+        "博"
+      ],
+      "colleges": null,
+      "departments": null,
+      "identity": null,
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 80,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": "未領其他獎學金",
+      "can_combine": false
+    },
+    "raw_text": "系所條件：經濟系,環工系,環工所,水利系,資工所,數學系,數學所,數據所,財金所\n身份條件(家庭狀況)：不限\n身份限制：不含新生\n其他條件：未領其他獎學金\n應繳文件：1.申請書1份(請申請人須簽名及蓋章,系主任亦須簽名及蓋章) 2.匯款資料同意書(請黏貼身分證、學生證正面、存摺封面影本) 3.成績單1份 4.在學證明(請至註冊組蓋已註冊章) 5.清寒證明1份(若有需要請繳交清寒證明)\n注意事項：由系辦各自辦理推薦作業，並將推薦學生資料送回生輔組。",
+    "needs_review": true
   },
   {
     "id": "a15110-020",
@@ -16410,6 +16410,42 @@
     "needs_review": false
   },
   {
+    "id": "a4388-002",
+    "title": "教育部接受捐助獎學基金會-林歡邦先生獎學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a4388-002",
+    "category": "政府",
+    "deadline": "2021-09-24",
+    "amount": "每名12,000元",
+    "quota": "機械、化工共1名",
+    "apply_docs": "1.申請表1份(共2張,記得簽名) 2.學生證正反面影本1份(請黏貼於申請表，請至註冊組加蓋註冊章)，或在學證明(請至註冊組辦理)。 3.個人資料提供同意書1份 4.資訊不公開聲明書 5.成績單1份 6.低收入戶或中低收入戶1份(具備條件者請提供，並請黏貼於申請表) 7.身心障礙手冊影本1份(具備條件者請提供，並請黏貼於申請表)",
+    "submit_methods": null,
+    "form_url": null,
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四"
+      ],
+      "colleges": null,
+      "departments": null,
+      "identity": null,
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 80,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": "1.應屆畢業生者，由畢業學校送件。 2.轉校學生、插班學生，由原學校送件。",
+      "can_combine": false
+    },
+    "raw_text": "系所條件：機械系,機械所,化工系,化工所\n身份條件(家庭狀況)：不限\n身份限制：不含新生\n其他條件：1.應屆畢業生者，由畢業學校送件。 2.轉校學生、插班學生，由原學校送件。\n區域條件：不限\n應繳文件：1.申請表1份(共2張,記得簽名) 2.學生證正反面影本1份(請黏貼於申請表，請至註冊組加蓋註冊章)，或在學證明(請至註冊組辦理)。 3.個人資料提供同意書1份 4.資訊不公開聲明書 5.成績單1份 6.低收入戶或中低收入戶1份(具備條件者請提供，並請黏貼於申請表) 7.身心障礙手冊影本1份(具備條件者請提供，並請黏貼於申請表)\n注意事項：1.每位學生最多申請二項獎金，最多以獲配乙項獎學金為限。",
+    "needs_review": true
+  },
+  {
     "id": "a4388-010",
     "title": "教育部接受捐助獎學基金會-王志信先生獎學金",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a4388-010",
@@ -16445,42 +16481,6 @@
       "can_combine": false
     },
     "raw_text": "系所條件：不限\n身份條件(家庭狀況)：成績優異\n身份限制：不含新生\n其他條件：1.澎湖縣籍學生，學業成績優異者。 2.應屆畢業生者，由畢業學校送件。\n區域條件：具有中華民國國籍,設籍澎湖縣\n應繳文件：1.申請表1份(共2張,記得簽名) 2.學生證正反面影本1份(請黏貼於申請表，請至註冊組加蓋註冊章)，或在學證明(請至註冊組辦理)。 3.個人資料提供同意書1份 4.資訊不公開聲明書 5.成績單1份 6.低收入戶或中低收入戶1份(具備條件者請提供，並請黏貼於申請表) 7.身心障礙手冊影本1份(具備條件者請提供，並請黏貼於申請表)\n注意事項：1.每位學生最多申請二項獎金，最多以獲配乙項獎學金為限。",
-    "needs_review": true
-  },
-  {
-    "id": "a4388-002",
-    "title": "教育部接受捐助獎學基金會-林歡邦先生獎學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a4388-002",
-    "category": "政府",
-    "deadline": "2021-09-24",
-    "amount": "每名12,000元",
-    "quota": "機械、化工共1名",
-    "apply_docs": "1.申請表1份(共2張,記得簽名) 2.學生證正反面影本1份(請黏貼於申請表，請至註冊組加蓋註冊章)，或在學證明(請至註冊組辦理)。 3.個人資料提供同意書1份 4.資訊不公開聲明書 5.成績單1份 6.低收入戶或中低收入戶1份(具備條件者請提供，並請黏貼於申請表) 7.身心障礙手冊影本1份(具備條件者請提供，並請黏貼於申請表)",
-    "submit_methods": null,
-    "form_url": null,
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四"
-      ],
-      "colleges": null,
-      "departments": null,
-      "identity": null,
-      "economic_status": [
-        "無限制"
-      ],
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 80,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": "1.應屆畢業生者，由畢業學校送件。 2.轉校學生、插班學生，由原學校送件。",
-      "can_combine": false
-    },
-    "raw_text": "系所條件：機械系,機械所,化工系,化工所\n身份條件(家庭狀況)：不限\n身份限制：不含新生\n其他條件：1.應屆畢業生者，由畢業學校送件。 2.轉校學生、插班學生，由原學校送件。\n區域條件：不限\n應繳文件：1.申請表1份(共2張,記得簽名) 2.學生證正反面影本1份(請黏貼於申請表，請至註冊組加蓋註冊章)，或在學證明(請至註冊組辦理)。 3.個人資料提供同意書1份 4.資訊不公開聲明書 5.成績單1份 6.低收入戶或中低收入戶1份(具備條件者請提供，並請黏貼於申請表) 7.身心障礙手冊影本1份(具備條件者請提供，並請黏貼於申請表)\n注意事項：1.每位學生最多申請二項獎金，最多以獲配乙項獎學金為限。",
     "needs_review": true
   },
   {
@@ -16820,44 +16820,6 @@
     "needs_review": false
   },
   {
-    "id": "a13110-010",
-    "title": "高雄成大校友文教基金會-愛心團獎助學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a13110-010",
-    "category": "校內",
-    "deadline": "2021-04-30",
-    "amount": "每名25,000元",
-    "quota": "最多8名(化工系保障2名)",
-    "apply_docs": "1.申請書1份。 2.全家綜合所得稅證明及其他有助於審查之證明文件(如清寒證明、全家戶籍謄本等)。 3.歷年成績單。 4.自傳（包括家庭狀況描述、人生觀、興趣嗜好、未來志向等）。",
-    "submit_methods": null,
-    "form_url": null,
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四",
-        "碩",
-        "博"
-      ],
-      "colleges": "all",
-      "departments": "all",
-      "identity": "all",
-      "economic_status": [
-        "清寒"
-      ],
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 60,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": null,
-      "can_combine": true
-    },
-    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：清寒生\n應繳文件：1.申請書1份。 2.全家綜合所得稅證明及其他有助於審查之證明文件(如清寒證明、全家戶籍謄本等)。 3.歷年成績單。 4.自傳（包括家庭狀況描述、人生觀、興趣嗜好、未來志向等）。",
-    "needs_review": false
-  },
-  {
     "id": "a16110-030",
     "title": "財團法人龍應台文化基金會-思學堂獎學金計畫",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a16110-030",
@@ -16936,6 +16898,44 @@
       "can_combine": true
     },
     "raw_text": "系所條件：不限\n身份條件(家庭狀況)：原住民\n應繳文件：(一)簡易計畫書乙份，包含自傳或是團隊成員介紹、有利原住民族國際交流活動規劃或是具體執行成效。 (二)在學證明書 （團隊申請時，至少半數成員必須是在學之學生）。 (三)族群證明文件。 (四)有利於審查之證明（如：具有原住民族主體意識之實踐、書寫、創作或推薦等）。 申請文件備齊並附上聯絡電話與e-mail信箱帳號後，請於2021年4月30日前（以郵戳為憑）寄送至「974花蓮縣壽豐鄉大學路二段1號國立東華大學原住民民族學院原住民族國際事務中心」，收件人註明「吳許富美紀念獎學金審查委員會」。",
+    "needs_review": false
+  },
+  {
+    "id": "a13110-010",
+    "title": "高雄成大校友文教基金會-愛心團獎助學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a13110-010",
+    "category": "校內",
+    "deadline": "2021-04-30",
+    "amount": "每名25,000元",
+    "quota": "最多8名(化工系保障2名)",
+    "apply_docs": "1.申請書1份。 2.全家綜合所得稅證明及其他有助於審查之證明文件(如清寒證明、全家戶籍謄本等)。 3.歷年成績單。 4.自傳（包括家庭狀況描述、人生觀、興趣嗜好、未來志向等）。",
+    "submit_methods": null,
+    "form_url": null,
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四",
+        "碩",
+        "博"
+      ],
+      "colleges": "all",
+      "departments": "all",
+      "identity": "all",
+      "economic_status": [
+        "清寒"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 60,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": null,
+      "can_combine": true
+    },
+    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：清寒生\n應繳文件：1.申請書1份。 2.全家綜合所得稅證明及其他有助於審查之證明文件(如清寒證明、全家戶籍謄本等)。 3.歷年成績單。 4.自傳（包括家庭狀況描述、人生觀、興趣嗜好、未來志向等）。",
     "needs_review": false
   },
   {
@@ -17431,6 +17431,42 @@
     "needs_review": false
   },
   {
+    "id": "e0688-030",
+    "title": "台灣省農田水利聯合會-錫綬獎學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=e0688-030",
+    "category": "其他",
+    "deadline": "2020-09-30",
+    "amount": "每名10,000元",
+    "quota": "全國12名",
+    "apply_docs": "1.申請書(需蓋章,附2吋照片)1份 2.成績單1份 3.在學證明1份(請至註冊組辦理) 4.會員或員工子弟證明書(請所屬水利會給予文號證明)",
+    "submit_methods": null,
+    "form_url": null,
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四"
+      ],
+      "colleges": null,
+      "departments": null,
+      "identity": "all",
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 80,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": "1.各農田水利會會員或員工子弟就讀以上科系者。 2.未領其他獎學金。",
+      "can_combine": false
+    },
+    "raw_text": "系所條件：水利系,土木系\n身份條件(家庭狀況)：不限\n其他條件：1.各農田水利會會員或員工子弟就讀以上科系者。 2.未領其他獎學金。\n應繳文件：1.申請書(需蓋章,附2吋照片)1份 2.成績單1份 3.在學證明1份(請至註冊組辦理) 4.會員或員工子弟證明書(請所屬水利會給予文號證明)\n注意事項：*各農田水利會會員(以不欠會費,工程費為限)或員工子弟(子女,孫子女,弟妹) *農田水利會聯合會,台灣地區各農田水利會及聯合建設基金管理委員會工子弟,亦得參加申請",
+    "needs_review": true
+  },
+  {
     "id": "a4397-020",
     "title": "臺北市政府勞動局-失業勞工子女獎學金",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a4397-020",
@@ -17468,42 +17504,6 @@
       "can_combine": false
     },
     "raw_text": "系所條件：不限\n身份條件(家庭狀況)：申請人為非自願離職失業勞工，子女尚在就讀中\n身份限制：子女年齡在27（含）歲以下就讀國內高中職、大專院校或研究所\n其他條件：連續且超過3個月以上、未逾六個月之勞工，其子女就讀國內高中(職)以上 (含高中職)各級學校具有正式學籍學生。\n區域條件：具中華民國國籍並設籍台北市\n應繳文件：1.申請書。 2.申請人金融機構存摺封面影本一份。 3.最近一次失業給付認定收執聯影本或非自願離職證明文件影本。 【若已請領失業給付或勞工保險老年給付，再度就業又非自願離職者，應檢附非自願離職證明文件影本。】 4.子女109學年度第1學期學費繳款單及完成繳款證明單之影本。 5.申請人及配偶「108年度綜合所得稅各類所得資料清單」各一份 (請洽各稅捐單位申請列印)，並請先行核對 夫妻所得總額是否低於新臺幣114萬元。 6.申請截止日前三個月內之全戶戶籍謄本一份。 (配偶及子女若與申請人不同戶籍時，應併同檢附戶籍謄本）\n注意事項：1.申請書請由網址https://bola.gov.taipei/News_Content.aspx?n=A935A294AE539706&sms=233B2F9EBC054F09&s=4B50CC07573BD84D 下載。 2.申請人填寫申請書、切結書(如附表)及檢附相關證件，採通信申請方式， 以掛號郵寄方式於申請期限內（以郵戳為憑）逕寄臺北市政府勞動局勞動教育文化科 通訊地址： 臺北市信義區市府路１號東北區５樓，信封上請註明「申請失業勞工子女就學補助」字樣。 3.其它資訊請詳閱https://bola.gov.taipei/News_Content.aspx?n=A935A294AE539706&sms=233B2F9EBC054F09&s=4B50CC07573BD84D",
-    "needs_review": true
-  },
-  {
-    "id": "e0688-030",
-    "title": "台灣省農田水利聯合會-錫綬獎學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=e0688-030",
-    "category": "其他",
-    "deadline": "2020-09-30",
-    "amount": "每名10,000元",
-    "quota": "全國12名",
-    "apply_docs": "1.申請書(需蓋章,附2吋照片)1份 2.成績單1份 3.在學證明1份(請至註冊組辦理) 4.會員或員工子弟證明書(請所屬水利會給予文號證明)",
-    "submit_methods": null,
-    "form_url": null,
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四"
-      ],
-      "colleges": null,
-      "departments": null,
-      "identity": "all",
-      "economic_status": [
-        "無限制"
-      ],
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 80,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": "1.各農田水利會會員或員工子弟就讀以上科系者。 2.未領其他獎學金。",
-      "can_combine": false
-    },
-    "raw_text": "系所條件：水利系,土木系\n身份條件(家庭狀況)：不限\n其他條件：1.各農田水利會會員或員工子弟就讀以上科系者。 2.未領其他獎學金。\n應繳文件：1.申請書(需蓋章,附2吋照片)1份 2.成績單1份 3.在學證明1份(請至註冊組辦理) 4.會員或員工子弟證明書(請所屬水利會給予文號證明)\n注意事項：*各農田水利會會員(以不欠會費,工程費為限)或員工子弟(子女,孫子女,弟妹) *農田水利會聯合會,台灣地區各農田水利會及聯合建設基金管理委員會工子弟,亦得參加申請",
     "needs_review": true
   },
   {
@@ -20573,43 +20573,6 @@
     "needs_review": true
   },
   {
-    "id": "a14100-070",
-    "title": "晶元光電股份有限公司-晶電獎助學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a14100-070",
-    "category": "民間",
-    "deadline": "2017-01-31",
-    "amount": "每名90,000元",
-    "quota": "全國15名",
-    "apply_docs": "1.線上申請：至晶元光電官網之活動網頁申請(網頁：http://www.epistar.com.tw/人力資源)。 2.申請表乙份(浮貼1吋照片)。 3.學生証正反影本乙份(請至註冊組蓋已註冊章)。 4.身分證正反影本乙份。 5.成績單乙份。 6.五年一貫預研生附上研究所錄取證明；博士生請附上博士資格考通過證明。 7.指導教授推薦函1份。 8.自傳或研究計畫。 9.其他各類優秀佐證影本(期刊投稿、專題研究、證照、得獎紀錄等)。",
-    "submit_methods": [
-      "線上",
-      "郵寄"
-    ],
-    "form_url": null,
-    "eligibility": {
-      "year": [
-        "碩",
-        "博"
-      ],
-      "colleges": null,
-      "departments": null,
-      "identity": "all",
-      "economic_status": [
-        "無限制"
-      ],
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 80,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": "未受領其他有服務規定之獎助學金或負有服務義務者",
-      "can_combine": false
-    },
-    "raw_text": "系所條件：機械所,電機所,物理所,材料所,化學所,化工所,光電所,工設所,資訊所,資工所\n身份條件(家庭狀況)：不限\n其他條件：未受領其他有服務規定之獎助學金或負有服務義務者\n應繳文件：1.線上申請：至晶元光電官網之活動網頁申請(網頁：http://www.epistar.com.tw/人力資源)。 2.申請表乙份(浮貼1吋照片)。 3.學生証正反影本乙份(請至註冊組蓋已註冊章)。 4.身分證正反影本乙份。 5.成績單乙份。 6.五年一貫預研生附上研究所錄取證明；博士生請附上博士資格考通過證明。 7.指導教授推薦函1份。 8.自傳或研究計畫。 9.其他各類優秀佐證影本(期刊投稿、專題研究、證照、得獎紀錄等)。\n注意事項：1.請逕寄至 晶圓光電獎助學金專案小組 南科:74145 台南市新市區大順九路16號 2線上申請請至:http://www.epistar.com.tw/人力資源 3.本獎學金需要簽訂合約，請申請者審慎思考。",
-    "needs_review": true
-  },
-  {
     "id": "a15103-010",
     "title": "財團法人天王救難基金會-家庭急難及災害濟助",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a15103-010",
@@ -20648,6 +20611,43 @@
     },
     "raw_text": "系所條件：不限\n身份條件(家庭狀況)：家遭變故\n其他條件：突逢變故而導致生活發生困境者。\n應繳文件：1.申請表1份(共2頁) 2.申請事由及需求欄位處(第2頁)，需請導師或專討老師簽名。 3.全戶戶籍謄本正本1份。 4.清寒證明正本1份(低收入戶或里長所出具證明) 5.最新年度國稅局所得資料及財產歸屬資料清單正本1份 6.個人存摺封面影本(無法提供個人帳戶，請填寫切結書1份) 7.在學證明1份 8.身障手冊 9.重大事故證明資料\n注意事項：1.請詳閱急難濟助辦法。",
     "needs_review": false
+  },
+  {
+    "id": "a14100-070",
+    "title": "晶元光電股份有限公司-晶電獎助學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a14100-070",
+    "category": "民間",
+    "deadline": "2017-01-31",
+    "amount": "每名90,000元",
+    "quota": "全國15名",
+    "apply_docs": "1.線上申請：至晶元光電官網之活動網頁申請(網頁：http://www.epistar.com.tw/人力資源)。 2.申請表乙份(浮貼1吋照片)。 3.學生証正反影本乙份(請至註冊組蓋已註冊章)。 4.身分證正反影本乙份。 5.成績單乙份。 6.五年一貫預研生附上研究所錄取證明；博士生請附上博士資格考通過證明。 7.指導教授推薦函1份。 8.自傳或研究計畫。 9.其他各類優秀佐證影本(期刊投稿、專題研究、證照、得獎紀錄等)。",
+    "submit_methods": [
+      "線上",
+      "郵寄"
+    ],
+    "form_url": null,
+    "eligibility": {
+      "year": [
+        "碩",
+        "博"
+      ],
+      "colleges": null,
+      "departments": null,
+      "identity": "all",
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 80,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": "未受領其他有服務規定之獎助學金或負有服務義務者",
+      "can_combine": false
+    },
+    "raw_text": "系所條件：機械所,電機所,物理所,材料所,化學所,化工所,光電所,工設所,資訊所,資工所\n身份條件(家庭狀況)：不限\n其他條件：未受領其他有服務規定之獎助學金或負有服務義務者\n應繳文件：1.線上申請：至晶元光電官網之活動網頁申請(網頁：http://www.epistar.com.tw/人力資源)。 2.申請表乙份(浮貼1吋照片)。 3.學生証正反影本乙份(請至註冊組蓋已註冊章)。 4.身分證正反影本乙份。 5.成績單乙份。 6.五年一貫預研生附上研究所錄取證明；博士生請附上博士資格考通過證明。 7.指導教授推薦函1份。 8.自傳或研究計畫。 9.其他各類優秀佐證影本(期刊投稿、專題研究、證照、得獎紀錄等)。\n注意事項：1.請逕寄至 晶圓光電獎助學金專案小組 南科:74145 台南市新市區大順九路16號 2線上申請請至:http://www.epistar.com.tw/人力資源 3.本獎學金需要簽訂合約，請申請者審慎思考。",
+    "needs_review": true
   },
   {
     "id": "a15105-160",
@@ -22755,46 +22755,6 @@
     "needs_review": true
   },
   {
-    "id": "a45102-050",
-    "title": "財團法人桃園佛教蓮社-佛學教育獎學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a45102-050",
-    "category": "民間",
-    "deadline": "2013-11-30",
-    "amount": "大學部每名10,000元、碩士生每名15,000元、博士生每名20,000元",
-    "quota": "不定",
-    "apply_docs": "相關文件請至網址:http://shimingai.wordpress.com/下載",
-    "submit_methods": [
-      "郵寄"
-    ],
-    "form_url": null,
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四",
-        "碩",
-        "博"
-      ],
-      "colleges": "all",
-      "departments": "all",
-      "identity": null,
-      "economic_status": [
-        "無限制"
-      ],
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": null,
-      "conduct_note": null,
-      "other_requirements": null,
-      "can_combine": true
-    },
-    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n身份限制：不含大學部一年級,碩士生三年級以上,博士生三年級以上\n區域條件：不限\n應繳文件：相關文件請至網址:http://shimingai.wordpress.com/下載\n注意事項：1.相關申請條件及注意事項請參閱網址http://shimingai.wordpress.com/查詢 2.備妥相關文件請逕寄至330桃園市朝陽街12號財團法人桃園佛教蓮社收 若有其他疑異請撥03-3397021~3洽詢 3.信封上請表明「申請桃園佛教蓮社佛學教育獎助學金」",
-    "needs_review": true
-  },
-  {
     "id": "a45102-060",
     "title": "明靄法師-慧印老和尚育僧獎學金",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a45102-060",
@@ -22833,6 +22793,46 @@
     },
     "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n區域條件：不限\n應繳文件：相關文件請至網址:http://shimingai.wordpress.com/下載\n注意事項：1.相關申請條件及注意事項請參閱網址http://shimingai.wordpress.com/查詢 2.備妥相關文件請逕寄至330桃園市朝陽街12號明靄法師收 若有其他疑異請撥03-3397021~3洽詢 3.信封上請表明「申請慧印老和尚育僧獎學金」",
     "needs_review": false
+  },
+  {
+    "id": "a45102-050",
+    "title": "財團法人桃園佛教蓮社-佛學教育獎學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a45102-050",
+    "category": "民間",
+    "deadline": "2013-11-30",
+    "amount": "大學部每名10,000元、碩士生每名15,000元、博士生每名20,000元",
+    "quota": "不定",
+    "apply_docs": "相關文件請至網址:http://shimingai.wordpress.com/下載",
+    "submit_methods": [
+      "郵寄"
+    ],
+    "form_url": null,
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四",
+        "碩",
+        "博"
+      ],
+      "colleges": "all",
+      "departments": "all",
+      "identity": null,
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": null,
+      "conduct_note": null,
+      "other_requirements": null,
+      "can_combine": true
+    },
+    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n身份限制：不含大學部一年級,碩士生三年級以上,博士生三年級以上\n區域條件：不限\n應繳文件：相關文件請至網址:http://shimingai.wordpress.com/下載\n注意事項：1.相關申請條件及注意事項請參閱網址http://shimingai.wordpress.com/查詢 2.備妥相關文件請逕寄至330桃園市朝陽街12號財團法人桃園佛教蓮社收 若有其他疑異請撥03-3397021~3洽詢 3.信封上請表明「申請桃園佛教蓮社佛學教育獎助學金」",
+    "needs_review": true
   },
   {
     "id": "a3488-302",
