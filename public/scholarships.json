@@ -1,5 +1,43 @@
 [
   {
+    "id": "a15106-010",
+    "title": "財團法人平安菁英教育基金會-平安菁英獎學金",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a15106-010",
+    "category": "民間",
+    "deadline": "2027-03-10",
+    "amount": "1.平安獎項：每名12,000元。2.菁英獎項：大學部80,000元，碩士生120,000元，博士生150,000元。",
+    "quota": "1.平安獎項：1.大專組全國85名。2.菁英獎項：大學部全國22名，碩士生全國14名，博士生全國6名。",
+    "apply_docs": "欲申請本項獎助學金者，請至網址 https://www.elite-well.org.tw/scholarship.php",
+    "submit_methods": null,
+    "form_url": null,
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四",
+        "碩",
+        "博"
+      ],
+      "colleges": "all",
+      "departments": "all",
+      "identity": "all",
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 80,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": "不限",
+      "can_combine": true
+    },
+    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n其他條件：不限\n應繳文件：欲申請本項獎助學金者，請至網址 https://www.elite-well.org.tw/scholarship.php",
+    "needs_review": false
+  },
+  {
     "id": "a17115-050",
     "title": "社團法人中華民國扶濟慈善協會-急難救助",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a17115-050",
@@ -76,6 +114,42 @@
     "needs_review": true
   },
   {
+    "id": "a4490-060",
+    "title": "台灣中油股份有限公司-大學暑期實習工讀暨獎學金徵選",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a4490-060",
+    "category": "民間",
+    "deadline": "2027-02-01",
+    "amount": "每名100,000元",
+    "quota": "全國至多15名",
+    "apply_docs": "欲申請本項獎助學金者，請至網址https://drive.google.com/drive/folders/1Ei5328MHIIh1QU1JNztcnB7u9FYIqN4V?usp=share_link 詳閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，送至生輔組申請。",
+    "submit_methods": [
+      "親送"
+    ],
+    "form_url": null,
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四"
+      ],
+      "colleges": "all",
+      "departments": "all",
+      "identity": "all",
+      "economic_status": null,
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 75,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": "大三\n1. 大三學生 2. 未領其他義務性獎學金",
+      "can_combine": false
+    },
+    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：大三\n其他條件：1. 大三學生 2. 未領其他義務性獎學金\n應繳文件：欲申請本項獎助學金者，請至網址https://drive.google.com/drive/folders/1Ei5328MHIIh1QU1JNztcnB7u9FYIqN4V?usp=share_link 詳閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，送至生輔組申請。",
+    "needs_review": true
+  },
+  {
     "id": "a17107-010",
     "title": "社團法人中華民國隧道協會-福清青年獎學金",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a17107-010",
@@ -114,6 +188,46 @@
     },
     "raw_text": "系所條件：工學院,規劃與設學院,理學院\n身份條件(家庭狀況)：不限\n其他條件：1.土木、水利、地質、營建、資源工程等工程相關學系三年級以上獲研究所學生。 2.曾修習 隧道工程、地下空間工程、工程地 質、土木施工學等與隧道相關課程並取得學分者。\n應繳文件：1.最近脫帽半身2吋照片一 張(貼妥於推薦書上)。 2.隧道工程、地下空間工程、工程地質 、土木施工學等與隧道相關課程學分證明及課綱資料。 3.推薦書1式乙份( 推薦書格式如附件)。 4.自薦資料乙份，內容應包含（限2頁A4或三分鐘影片）： (1)隧道相關經驗(2)對隧道工程之期許及展望(3)為何我應得到此獎學金\n注意事項：相關申請資訊 請至 https://forms.gle/3PxqFBvTaGrk9n4y9 參閱及線上雲端申請。",
     "needs_review": true
+  },
+  {
+    "id": "a16115-090",
+    "title": "晶豪科技股份有限公司-大專院校學生公益服務獎助",
+    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a16115-090",
+    "category": "民間",
+    "deadline": "2026-12-31",
+    "amount": "至多200,000元",
+    "quota": "不定",
+    "apply_docs": "1.欲申請本項獎助學金者，請至網址 https://www.esmtfoundation.org.tw/zh-tw 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，郵寄至申請辦法內指定信箱。 2.本獎項具有權利義務性質，請審慎思考再予以申請。",
+    "submit_methods": [
+      "郵寄"
+    ],
+    "form_url": null,
+    "eligibility": {
+      "year": [
+        "大一",
+        "大二",
+        "大三",
+        "大四",
+        "碩",
+        "博"
+      ],
+      "colleges": "all",
+      "departments": "all",
+      "identity": "all",
+      "economic_status": [
+        "無限制"
+      ],
+      "special_conditions": null,
+      "region": "all",
+      "region_extra": false,
+      "region_raw": null,
+      "gpa_min": 60,
+      "conduct_note": "操行成績需達 80 分",
+      "other_requirements": null,
+      "can_combine": false
+    },
+    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n應繳文件：1.欲申請本項獎助學金者，請至網址 https://www.esmtfoundation.org.tw/zh-tw 參閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，郵寄至申請辦法內指定信箱。 2.本獎項具有權利義務性質，請審慎思考再予以申請。\n注意事項：須自行規劃公益服務。",
+    "needs_review": false
   },
   {
     "id": "a13113-050",
@@ -5878,44 +5992,6 @@
     "needs_review": true
   },
   {
-    "id": "a15106-010",
-    "title": "財團法人平安菁英教育基金會-平安菁英獎學金",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a15106-010",
-    "category": "民間",
-    "deadline": "2026-09-21",
-    "amount": "1.平安獎項：每名12,000元。2.菁英獎項：大學部80,000元，碩士生120,000元，博士生150,000元。",
-    "quota": "1.平安獎項：1.大專組全國85名。2.菁英獎項：大學部全國22名，碩士生全國14名，博士生全國6名。",
-    "apply_docs": "欲申請本項獎助學金者，請至網址 https://www.elite-well.org.tw/scholarship.php",
-    "submit_methods": null,
-    "form_url": null,
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四",
-        "碩",
-        "博"
-      ],
-      "colleges": "all",
-      "departments": "all",
-      "identity": "all",
-      "economic_status": [
-        "無限制"
-      ],
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 80,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": "不限",
-      "can_combine": true
-    },
-    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：不限\n其他條件：不限\n應繳文件：欲申請本項獎助學金者，請至網址 https://www.elite-well.org.tw/scholarship.php",
-    "needs_review": false
-  },
-  {
     "id": "a15105-110",
     "title": "財團法人台南市蘇燦榮社會福利慈善事業基金會-獎學金",
     "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a15105-110",
@@ -11545,42 +11621,6 @@
     },
     "raw_text": "",
     "needs_review": false
-  },
-  {
-    "id": "a4490-060",
-    "title": "台灣中油股份有限公司-大學暑期實習工讀暨獎學金徵選",
-    "source_url": "https://sgd.adm.ncku.edu.tw/scholarship/detail.asp?獎項編號=a4490-060",
-    "category": "民間",
-    "deadline": "2026-01-30",
-    "amount": "每名100,000元",
-    "quota": "全國至多15名",
-    "apply_docs": "欲申請本項獎助學金者，請至網址https://drive.google.com/drive/folders/1Ei5328MHIIh1QU1JNztcnB7u9FYIqN4V?usp=share_link 詳閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，送至生輔組申請。",
-    "submit_methods": [
-      "親送"
-    ],
-    "form_url": null,
-    "eligibility": {
-      "year": [
-        "大一",
-        "大二",
-        "大三",
-        "大四"
-      ],
-      "colleges": "all",
-      "departments": "all",
-      "identity": "all",
-      "economic_status": null,
-      "special_conditions": null,
-      "region": "all",
-      "region_extra": false,
-      "region_raw": null,
-      "gpa_min": 75,
-      "conduct_note": "操行成績需達 80 分",
-      "other_requirements": "大三\n1. 大三學生 2. 未領其他義務性獎學金",
-      "can_combine": false
-    },
-    "raw_text": "系所條件：不限\n身份條件(家庭狀況)：大三\n其他條件：1. 大三學生 2. 未領其他義務性獎學金\n應繳文件：欲申請本項獎助學金者，請至網址https://drive.google.com/drive/folders/1Ei5328MHIIh1QU1JNztcnB7u9FYIqN4V?usp=share_link 詳閱相關申請辦法及下載申請表格，並於申請期限前，備妥相關資料，送至生輔組申請。",
-    "needs_review": true
   },
   {
     "id": "a1196-010",
